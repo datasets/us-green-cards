@@ -1,4 +1,4 @@
-New US green cards (lawful permanent residents) every year since 1820, and by country of birth and class of admission since 2015. The US granted 1.36 million in 2024, the most since the 1990-91 peak after the 1986 amnesty. From the Department of Homeland Security's Yearbook of Immigration Statistics.
+The US granted 1.36 million green cards in 2024, the most since the 1990-91 peak after the 1986 amnesty. New US green cards (lawful permanent residents) every year since 1820, and by country of birth and class of admission since 2015. From the Department of Homeland Security's Yearbook of Immigration Statistics.
 
 This is a frozen snapshot of the 2024 yearbook, retrieved on 19 December 2026 (see Upkeep).
 
