@@ -1,0 +1,238 @@
+{
+  "name": "us-green-cards",
+  "title": "US green cards per year",
+  "description": "New US green cards (lawful permanent residents) every year since 1820, and by country of birth and class of admission since 2015. The US granted 1.36 million in 2024, the most since the 1990-91 peak after the 1986 amnesty.",
+  "keywords": [
+    "us green cards per year",
+    "lawful permanent residents",
+    "us immigration statistics",
+    "green cards by country",
+    "dhs yearbook of immigration statistics",
+    "legal immigration us"
+  ],
+  "licenses": [
+    {
+      "name": "US-PD",
+      "title": "Public domain: a work of the US federal government (DHS Office of Homeland Security Statistics).",
+      "path": "https://www.usa.gov/government-copyright"
+    }
+  ],
+  "sources": [
+    {
+      "title": "DHS Office of Homeland Security Statistics, Yearbook of Immigration Statistics 2024: Lawful Permanent Residents (tables 1, 3 and 6)",
+      "path": "https://ohss.dhs.gov/system/files/2026-06/2026_0604_ohss_yearbook_lawful_permanent_residents_fy2024.xlsx"
+    },
+    {
+      "title": "OHSS Yearbook of Immigration Statistics",
+      "path": "https://ohss.dhs.gov/topics/immigration/yearbook"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-19"
+  },
+  "status": "enriched",
+  "resources": [
+    {
+      "path": "data/green-cards-by-year.csv",
+      "name": "by-year",
+      "title": "Persons obtaining lawful permanent resident status, fiscal years 1820-2024",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "fiscal_year"
+        ],
+        "fields": [
+          {
+            "name": "fiscal_year",
+            "type": "year",
+            "description": "US fiscal year: ending 30 September since 1976 (1976 covers 15 months); 30 June for 1868-1975; earlier years vary."
+          },
+          {
+            "name": "persons",
+            "type": "integer",
+            "description": "Persons obtaining lawful permanent resident status (rounded to the nearest 10 by DHS)."
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "DHS footnote (1976 covers 15 months)."
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/green-cards-by-country-of-birth.csv",
+      "name": "by-country-of-birth",
+      "title": "Green cards by region and country of birth, FY2015-2024",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "area",
+          "area_type",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "area",
+            "type": "string",
+            "description": "Country or region of birth, as named by DHS."
+          },
+          {
+            "name": "area_type",
+            "type": "string",
+            "description": "total, region, country or other ('All other countries' and 'Unknown').",
+            "constraints": {
+              "enum": [
+                "total",
+                "region",
+                "country",
+                "other"
+              ]
+            }
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Fiscal year."
+          },
+          {
+            "name": "persons",
+            "type": "integer",
+            "description": "Persons obtaining lawful permanent resident status (rounded to the nearest 10 by DHS). Empty where DHS shows no value."
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/green-cards-by-class.csv",
+      "name": "by-class",
+      "title": "Green cards by type and class of admission, FY2015-2024",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "type",
+          "class_path",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "type",
+            "type": "string",
+            "description": "all, adjustment of status (already in the US) or new arrival (from abroad).",
+            "constraints": {
+              "enum": [
+                "all",
+                "adjustment of status",
+                "new arrival"
+              ]
+            }
+          },
+          {
+            "name": "class_path",
+            "type": "string",
+            "description": "Unique class label: the class, or 'parent class > subclass'."
+          },
+          {
+            "name": "class",
+            "type": "string",
+            "description": "Class of admission, e.g. Immediate relatives of U.S. citizens, Employment-based preferences, Refugees."
+          },
+          {
+            "name": "level",
+            "type": "string",
+            "description": "total, class, or subclass (a part of the parent class).",
+            "constraints": {
+              "enum": [
+                "total",
+                "class",
+                "subclass"
+              ]
+            }
+          },
+          {
+            "name": "parent_class",
+            "type": "string",
+            "description": "For subclasses, the class they belong to."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Fiscal year."
+          },
+          {
+            "name": "persons",
+            "type": "integer",
+            "description": "Persons obtaining lawful permanent resident status (rounded to the nearest 10 by DHS)."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "by-year",
+      "title": "The US granted 1.36 million green cards in 2024, the most since the 1990-91 peak",
+      "description": "Persons obtaining lawful permanent resident status (green cards) per fiscal year, 1820-2024. The 1990-91 peak reflects people legalised under the 1986 Immigration Reform and Control Act.",
+      "resources": [
+        "by-year"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 340,
+        "transform": [
+          {
+            "calculate": "toNumber(datum.persons) / 1e6",
+            "as": "m"
+          },
+          {
+            "calculate": "datetime(toNumber(datum.fiscal_year), 6, 1)",
+            "as": "date"
+          }
+        ],
+        "mark": {
+          "type": "area",
+          "line": {
+            "color": "#111827"
+          },
+          "color": "#111827",
+          "opacity": 0.15
+        },
+        "encoding": {
+          "x": {
+            "field": "date",
+            "type": "temporal",
+            "title": null,
+            "axis": {
+              "format": "%Y"
+            }
+          },
+          "y": {
+            "field": "m",
+            "type": "quantitative",
+            "title": "Green cards granted (millions)"
+          },
+          "tooltip": [
+            {
+              "field": "fiscal_year",
+              "title": "Fiscal year"
+            },
+            {
+              "field": "persons",
+              "title": "Persons",
+              "type": "quantitative",
+              "format": ","
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

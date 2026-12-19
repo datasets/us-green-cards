@@ -1,0 +1,781 @@
+type,class_path,class,level,parent_class,year,persons
+all,Total,Total,total,,2015,1051030
+all,Total,Total,total,,2016,1183510
+all,Total,Total,total,,2017,1127170
+all,Total,Total,total,,2018,1096610
+all,Total,Total,total,,2019,1031770
+all,Total,Total,total,,2020,707360
+all,Total,Total,total,,2021,740000
+all,Total,Total,total,,2022,1018350
+all,Total,Total,total,,2023,1172910
+all,Total,Total,total,,2024,1364090
+all,Immediate relatives of U.S. citizens,Immediate relatives of U.S. citizens,class,,2015,465070
+all,Immediate relatives of U.S. citizens,Immediate relatives of U.S. citizens,class,,2016,566710
+all,Immediate relatives of U.S. citizens,Immediate relatives of U.S. citizens,class,,2017,516510
+all,Immediate relatives of U.S. citizens,Immediate relatives of U.S. citizens,class,,2018,478960
+all,Immediate relatives of U.S. citizens,Immediate relatives of U.S. citizens,class,,2019,505770
+all,Immediate relatives of U.S. citizens,Immediate relatives of U.S. citizens,class,,2020,321150
+all,Immediate relatives of U.S. citizens,Immediate relatives of U.S. citizens,class,,2021,385400
+all,Immediate relatives of U.S. citizens,Immediate relatives of U.S. citizens,class,,2022,428270
+all,Immediate relatives of U.S. citizens,Immediate relatives of U.S. citizens,class,,2023,551590
+all,Immediate relatives of U.S. citizens,Immediate relatives of U.S. citizens,class,,2024,672240
+all,Immediate relatives of U.S. citizens > Spouses,Spouses,subclass,Immediate relatives of U.S. citizens,2015,265370
+all,Immediate relatives of U.S. citizens > Spouses,Spouses,subclass,Immediate relatives of U.S. citizens,2016,304360
+all,Immediate relatives of U.S. citizens > Spouses,Spouses,subclass,Immediate relatives of U.S. citizens,2017,292910
+all,Immediate relatives of U.S. citizens > Spouses,Spouses,subclass,Immediate relatives of U.S. citizens,2018,268150
+all,Immediate relatives of U.S. citizens > Spouses,Spouses,subclass,Immediate relatives of U.S. citizens,2019,304330
+all,Immediate relatives of U.S. citizens > Spouses,Spouses,subclass,Immediate relatives of U.S. citizens,2020,195720
+all,Immediate relatives of U.S. citizens > Spouses,Spouses,subclass,Immediate relatives of U.S. citizens,2021,251830
+all,Immediate relatives of U.S. citizens > Spouses,Spouses,subclass,Immediate relatives of U.S. citizens,2022,238630
+all,Immediate relatives of U.S. citizens > Spouses,Spouses,subclass,Immediate relatives of U.S. citizens,2023,276080
+all,Immediate relatives of U.S. citizens > Spouses,Spouses,subclass,Immediate relatives of U.S. citizens,2024,343000
+all,Immediate relatives of U.S. citizens > Children,Children,subclass,Immediate relatives of U.S. citizens,2015,66740
+all,Immediate relatives of U.S. citizens > Children,Children,subclass,Immediate relatives of U.S. citizens,2016,88490
+all,Immediate relatives of U.S. citizens > Children,Children,subclass,Immediate relatives of U.S. citizens,2017,74990
+all,Immediate relatives of U.S. citizens > Children,Children,subclass,Immediate relatives of U.S. citizens,2018,66790
+all,Immediate relatives of U.S. citizens > Children,Children,subclass,Immediate relatives of U.S. citizens,2019,61300
+all,Immediate relatives of U.S. citizens > Children,Children,subclass,Immediate relatives of U.S. citizens,2020,37380
+all,Immediate relatives of U.S. citizens > Children,Children,subclass,Immediate relatives of U.S. citizens,2021,53060
+all,Immediate relatives of U.S. citizens > Children,Children,subclass,Immediate relatives of U.S. citizens,2022,57130
+all,Immediate relatives of U.S. citizens > Children,Children,subclass,Immediate relatives of U.S. citizens,2023,67150
+all,Immediate relatives of U.S. citizens > Children,Children,subclass,Immediate relatives of U.S. citizens,2024,76680
+all,Immediate relatives of U.S. citizens > Parents,Parents,subclass,Immediate relatives of U.S. citizens,2015,132960
+all,Immediate relatives of U.S. citizens > Parents,Parents,subclass,Immediate relatives of U.S. citizens,2016,173850
+all,Immediate relatives of U.S. citizens > Parents,Parents,subclass,Immediate relatives of U.S. citizens,2017,148610
+all,Immediate relatives of U.S. citizens > Parents,Parents,subclass,Immediate relatives of U.S. citizens,2018,144020
+all,Immediate relatives of U.S. citizens > Parents,Parents,subclass,Immediate relatives of U.S. citizens,2019,140130
+all,Immediate relatives of U.S. citizens > Parents,Parents,subclass,Immediate relatives of U.S. citizens,2020,88050
+all,Immediate relatives of U.S. citizens > Parents,Parents,subclass,Immediate relatives of U.S. citizens,2021,80520
+all,Immediate relatives of U.S. citizens > Parents,Parents,subclass,Immediate relatives of U.S. citizens,2022,132510
+all,Immediate relatives of U.S. citizens > Parents,Parents,subclass,Immediate relatives of U.S. citizens,2023,208350
+all,Immediate relatives of U.S. citizens > Parents,Parents,subclass,Immediate relatives of U.S. citizens,2024,252570
+all,Family-sponsored preferences,Family-sponsored preferences,class,,2015,213910
+all,Family-sponsored preferences,Family-sponsored preferences,class,,2016,238090
+all,Family-sponsored preferences,Family-sponsored preferences,class,,2017,232240
+all,Family-sponsored preferences,Family-sponsored preferences,class,,2018,216560
+all,Family-sponsored preferences,Family-sponsored preferences,class,,2019,204140
+all,Family-sponsored preferences,Family-sponsored preferences,class,,2020,121560
+all,Family-sponsored preferences,Family-sponsored preferences,class,,2021,65690
+all,Family-sponsored preferences,Family-sponsored preferences,class,,2022,166040
+all,Family-sponsored preferences,Family-sponsored preferences,class,,2023,204240
+all,Family-sponsored preferences,Family-sponsored preferences,class,,2024,188190
+all,Family-sponsored preferences > First: Unmarried sons/daughters of U.S. citizens and their children,First: Unmarried sons/daughters of U.S. citizens and their children,subclass,Family-sponsored preferences,2015,24530
+all,Family-sponsored preferences > First: Unmarried sons/daughters of U.S. citizens and their children,First: Unmarried sons/daughters of U.S. citizens and their children,subclass,Family-sponsored preferences,2016,22070
+all,Family-sponsored preferences > First: Unmarried sons/daughters of U.S. citizens and their children,First: Unmarried sons/daughters of U.S. citizens and their children,subclass,Family-sponsored preferences,2017,26220
+all,Family-sponsored preferences > First: Unmarried sons/daughters of U.S. citizens and their children,First: Unmarried sons/daughters of U.S. citizens and their children,subclass,Family-sponsored preferences,2018,27250
+all,Family-sponsored preferences > First: Unmarried sons/daughters of U.S. citizens and their children,First: Unmarried sons/daughters of U.S. citizens and their children,subclass,Family-sponsored preferences,2019,24500
+all,Family-sponsored preferences > First: Unmarried sons/daughters of U.S. citizens and their children,First: Unmarried sons/daughters of U.S. citizens and their children,subclass,Family-sponsored preferences,2020,11380
+all,Family-sponsored preferences > First: Unmarried sons/daughters of U.S. citizens and their children,First: Unmarried sons/daughters of U.S. citizens and their children,subclass,Family-sponsored preferences,2021,6840
+all,Family-sponsored preferences > First: Unmarried sons/daughters of U.S. citizens and their children,First: Unmarried sons/daughters of U.S. citizens and their children,subclass,Family-sponsored preferences,2022,17760
+all,Family-sponsored preferences > First: Unmarried sons/daughters of U.S. citizens and their children,First: Unmarried sons/daughters of U.S. citizens and their children,subclass,Family-sponsored preferences,2023,23690
+all,Family-sponsored preferences > First: Unmarried sons/daughters of U.S. citizens and their children,First: Unmarried sons/daughters of U.S. citizens and their children,subclass,Family-sponsored preferences,2024,22140
+all,"Family-sponsored preferences > Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents","Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents",subclass,Family-sponsored preferences,2015,104890
+all,"Family-sponsored preferences > Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents","Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents",subclass,Family-sponsored preferences,2016,121270
+all,"Family-sponsored preferences > Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents","Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents",subclass,Family-sponsored preferences,2017,113500
+all,"Family-sponsored preferences > Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents","Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents",subclass,Family-sponsored preferences,2018,109840
+all,"Family-sponsored preferences > Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents","Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents",subclass,Family-sponsored preferences,2019,93400
+all,"Family-sponsored preferences > Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents","Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents",subclass,Family-sponsored preferences,2020,51700
+all,"Family-sponsored preferences > Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents","Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents",subclass,Family-sponsored preferences,2021,39130
+all,"Family-sponsored preferences > Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents","Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents",subclass,Family-sponsored preferences,2022,89860
+all,"Family-sponsored preferences > Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents","Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents",subclass,Family-sponsored preferences,2023,116560
+all,"Family-sponsored preferences > Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents","Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents",subclass,Family-sponsored preferences,2024,87430
+all,Family-sponsored preferences > Third: Married sons/daughters of U.S. citizens and their spouses and children,Third: Married sons/daughters of U.S. citizens and their spouses and children,subclass,Family-sponsored preferences,2015,24270
+all,Family-sponsored preferences > Third: Married sons/daughters of U.S. citizens and their spouses and children,Third: Married sons/daughters of U.S. citizens and their spouses and children,subclass,Family-sponsored preferences,2016,27390
+all,Family-sponsored preferences > Third: Married sons/daughters of U.S. citizens and their spouses and children,Third: Married sons/daughters of U.S. citizens and their spouses and children,subclass,Family-sponsored preferences,2017,23260
+all,Family-sponsored preferences > Third: Married sons/daughters of U.S. citizens and their spouses and children,Third: Married sons/daughters of U.S. citizens and their spouses and children,subclass,Family-sponsored preferences,2018,19530
+all,Family-sponsored preferences > Third: Married sons/daughters of U.S. citizens and their spouses and children,Third: Married sons/daughters of U.S. citizens and their spouses and children,subclass,Family-sponsored preferences,2019,25210
+all,Family-sponsored preferences > Third: Married sons/daughters of U.S. citizens and their spouses and children,Third: Married sons/daughters of U.S. citizens and their spouses and children,subclass,Family-sponsored preferences,2020,13930
+all,Family-sponsored preferences > Third: Married sons/daughters of U.S. citizens and their spouses and children,Third: Married sons/daughters of U.S. citizens and their spouses and children,subclass,Family-sponsored preferences,2021,6630
+all,Family-sponsored preferences > Third: Married sons/daughters of U.S. citizens and their spouses and children,Third: Married sons/daughters of U.S. citizens and their spouses and children,subclass,Family-sponsored preferences,2022,17450
+all,Family-sponsored preferences > Third: Married sons/daughters of U.S. citizens and their spouses and children,Third: Married sons/daughters of U.S. citizens and their spouses and children,subclass,Family-sponsored preferences,2023,19180
+all,Family-sponsored preferences > Third: Married sons/daughters of U.S. citizens and their spouses and children,Third: Married sons/daughters of U.S. citizens and their spouses and children,subclass,Family-sponsored preferences,2024,22000
+all,Family-sponsored preferences > Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,subclass,Family-sponsored preferences,2015,60210
+all,Family-sponsored preferences > Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,subclass,Family-sponsored preferences,2016,67360
+all,Family-sponsored preferences > Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,subclass,Family-sponsored preferences,2017,69260
+all,Family-sponsored preferences > Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,subclass,Family-sponsored preferences,2018,59940
+all,Family-sponsored preferences > Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,subclass,Family-sponsored preferences,2019,61030
+all,Family-sponsored preferences > Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,subclass,Family-sponsored preferences,2020,44550
+all,Family-sponsored preferences > Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,subclass,Family-sponsored preferences,2021,13100
+all,Family-sponsored preferences > Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,subclass,Family-sponsored preferences,2022,40970
+all,Family-sponsored preferences > Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,subclass,Family-sponsored preferences,2023,44820
+all,Family-sponsored preferences > Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,subclass,Family-sponsored preferences,2024,56620
+all,Employment-based preferences,Employment-based preferences,class,,2015,144050
+all,Employment-based preferences,Employment-based preferences,class,,2016,137890
+all,Employment-based preferences,Employment-based preferences,class,,2017,137860
+all,Employment-based preferences,Employment-based preferences,class,,2018,138170
+all,Employment-based preferences,Employment-based preferences,class,,2019,139460
+all,Employment-based preferences,Employment-based preferences,class,,2020,148960
+all,Employment-based preferences,Employment-based preferences,class,,2021,193340
+all,Employment-based preferences,Employment-based preferences,class,,2022,270280
+all,Employment-based preferences,Employment-based preferences,class,,2023,196760
+all,Employment-based preferences,Employment-based preferences,class,,2024,171120
+all,Employment-based preferences > First: Priority workers,First: Priority workers,subclass,Employment-based preferences,2015,41690
+all,Employment-based preferences > First: Priority workers,First: Priority workers,subclass,Employment-based preferences,2016,42860
+all,Employment-based preferences > First: Priority workers,First: Priority workers,subclass,Employment-based preferences,2017,41060
+all,Employment-based preferences > First: Priority workers,First: Priority workers,subclass,Employment-based preferences,2018,39510
+all,Employment-based preferences > First: Priority workers,First: Priority workers,subclass,Employment-based preferences,2019,39470
+all,Employment-based preferences > First: Priority workers,First: Priority workers,subclass,Employment-based preferences,2020,47390
+all,Employment-based preferences > First: Priority workers,First: Priority workers,subclass,Employment-based preferences,2021,61450
+all,Employment-based preferences > First: Priority workers,First: Priority workers,subclass,Employment-based preferences,2022,53430
+all,Employment-based preferences > First: Priority workers,First: Priority workers,subclass,Employment-based preferences,2023,57140
+all,Employment-based preferences > First: Priority workers,First: Priority workers,subclass,Employment-based preferences,2024,46990
+all,Employment-based preferences > Second: Professionals with advanced degrees or persons of exceptional ability,Second: Professionals with advanced degrees or persons of exceptional ability,subclass,Employment-based preferences,2015,44340
+all,Employment-based preferences > Second: Professionals with advanced degrees or persons of exceptional ability,Second: Professionals with advanced degrees or persons of exceptional ability,subclass,Employment-based preferences,2016,38860
+all,Employment-based preferences > Second: Professionals with advanced degrees or persons of exceptional ability,Second: Professionals with advanced degrees or persons of exceptional ability,subclass,Employment-based preferences,2017,39330
+all,Employment-based preferences > Second: Professionals with advanced degrees or persons of exceptional ability,Second: Professionals with advanced degrees or persons of exceptional ability,subclass,Employment-based preferences,2018,40100
+all,Employment-based preferences > Second: Professionals with advanced degrees or persons of exceptional ability,Second: Professionals with advanced degrees or persons of exceptional ability,subclass,Employment-based preferences,2019,39510
+all,Employment-based preferences > Second: Professionals with advanced degrees or persons of exceptional ability,Second: Professionals with advanced degrees or persons of exceptional ability,subclass,Employment-based preferences,2020,43670
+all,Employment-based preferences > Second: Professionals with advanced degrees or persons of exceptional ability,Second: Professionals with advanced degrees or persons of exceptional ability,subclass,Employment-based preferences,2021,59830
+all,Employment-based preferences > Second: Professionals with advanced degrees or persons of exceptional ability,Second: Professionals with advanced degrees or persons of exceptional ability,subclass,Employment-based preferences,2022,109080
+all,Employment-based preferences > Second: Professionals with advanced degrees or persons of exceptional ability,Second: Professionals with advanced degrees or persons of exceptional ability,subclass,Employment-based preferences,2023,55790
+all,Employment-based preferences > Second: Professionals with advanced degrees or persons of exceptional ability,Second: Professionals with advanced degrees or persons of exceptional ability,subclass,Employment-based preferences,2024,46580
+all,"Employment-based preferences > Third: Skilled workers, professionals, and unskilled workers","Third: Skilled workers, professionals, and unskilled workers",subclass,Employment-based preferences,2015,37240
+all,"Employment-based preferences > Third: Skilled workers, professionals, and unskilled workers","Third: Skilled workers, professionals, and unskilled workers",subclass,Employment-based preferences,2016,35930
+all,"Employment-based preferences > Third: Skilled workers, professionals, and unskilled workers","Third: Skilled workers, professionals, and unskilled workers",subclass,Employment-based preferences,2017,38080
+all,"Employment-based preferences > Third: Skilled workers, professionals, and unskilled workers","Third: Skilled workers, professionals, and unskilled workers",subclass,Employment-based preferences,2018,39230
+all,"Employment-based preferences > Third: Skilled workers, professionals, and unskilled workers","Third: Skilled workers, professionals, and unskilled workers",subclass,Employment-based preferences,2019,41790
+all,"Employment-based preferences > Third: Skilled workers, professionals, and unskilled workers","Third: Skilled workers, professionals, and unskilled workers",subclass,Employment-based preferences,2020,43220
+all,"Employment-based preferences > Third: Skilled workers, professionals, and unskilled workers","Third: Skilled workers, professionals, and unskilled workers",subclass,Employment-based preferences,2021,54100
+all,"Employment-based preferences > Third: Skilled workers, professionals, and unskilled workers","Third: Skilled workers, professionals, and unskilled workers",subclass,Employment-based preferences,2022,79360
+all,"Employment-based preferences > Third: Skilled workers, professionals, and unskilled workers","Third: Skilled workers, professionals, and unskilled workers",subclass,Employment-based preferences,2023,57310
+all,"Employment-based preferences > Third: Skilled workers, professionals, and unskilled workers","Third: Skilled workers, professionals, and unskilled workers",subclass,Employment-based preferences,2024,48550
+all,Employment-based preferences > Fourth: Certain special immigrants,Fourth: Certain special immigrants,subclass,Employment-based preferences,2015,10580
+all,Employment-based preferences > Fourth: Certain special immigrants,Fourth: Certain special immigrants,subclass,Employment-based preferences,2016,10380
+all,Employment-based preferences > Fourth: Certain special immigrants,Fourth: Certain special immigrants,subclass,Employment-based preferences,2017,9500
+all,Employment-based preferences > Fourth: Certain special immigrants,Fourth: Certain special immigrants,subclass,Employment-based preferences,2018,9710
+all,Employment-based preferences > Fourth: Certain special immigrants,Fourth: Certain special immigrants,subclass,Employment-based preferences,2019,9610
+all,Employment-based preferences > Fourth: Certain special immigrants,Fourth: Certain special immigrants,subclass,Employment-based preferences,2020,10700
+all,Employment-based preferences > Fourth: Certain special immigrants,Fourth: Certain special immigrants,subclass,Employment-based preferences,2021,15320
+all,Employment-based preferences > Fourth: Certain special immigrants,Fourth: Certain special immigrants,subclass,Employment-based preferences,2022,20530
+all,Employment-based preferences > Fourth: Certain special immigrants,Fourth: Certain special immigrants,subclass,Employment-based preferences,2023,14600
+all,Employment-based preferences > Fourth: Certain special immigrants,Fourth: Certain special immigrants,subclass,Employment-based preferences,2024,14460
+all,Employment-based preferences > Fifth: Employment creation (investors),Fifth: Employment creation (investors),subclass,Employment-based preferences,2015,10190
+all,Employment-based preferences > Fifth: Employment creation (investors),Fifth: Employment creation (investors),subclass,Employment-based preferences,2016,9860
+all,Employment-based preferences > Fifth: Employment creation (investors),Fifth: Employment creation (investors),subclass,Employment-based preferences,2017,9880
+all,Employment-based preferences > Fifth: Employment creation (investors),Fifth: Employment creation (investors),subclass,Employment-based preferences,2018,9620
+all,Employment-based preferences > Fifth: Employment creation (investors),Fifth: Employment creation (investors),subclass,Employment-based preferences,2019,9090
+all,Employment-based preferences > Fifth: Employment creation (investors),Fifth: Employment creation (investors),subclass,Employment-based preferences,2020,3980
+all,Employment-based preferences > Fifth: Employment creation (investors),Fifth: Employment creation (investors),subclass,Employment-based preferences,2021,2640
+all,Employment-based preferences > Fifth: Employment creation (investors),Fifth: Employment creation (investors),subclass,Employment-based preferences,2022,7880
+all,Employment-based preferences > Fifth: Employment creation (investors),Fifth: Employment creation (investors),subclass,Employment-based preferences,2023,11930
+all,Employment-based preferences > Fifth: Employment creation (investors),Fifth: Employment creation (investors),subclass,Employment-based preferences,2024,14540
+all,Diversity,Diversity,class,,2015,47930
+all,Diversity,Diversity,class,,2016,49870
+all,Diversity,Diversity,class,,2017,51590
+all,Diversity,Diversity,class,,2018,45350
+all,Diversity,Diversity,class,,2019,43460
+all,Diversity,Diversity,class,,2020,25030
+all,Diversity,Diversity,class,,2021,15150
+all,Diversity,Diversity,class,,2022,43230
+all,Diversity,Diversity,class,,2023,67350
+all,Diversity,Diversity,class,,2024,49890
+all,Refugees,Refugees,class,,2015,118430
+all,Refugees,Refugees,class,,2016,120220
+all,Refugees,Refugees,class,,2017,120360
+all,Refugees,Refugees,class,,2018,155730
+all,Refugees,Refugees,class,,2019,80910
+all,Refugees,Refugees,class,,2020,44400
+all,Refugees,Refugees,class,,2021,35850
+all,Refugees,Refugees,class,,2022,29420
+all,Refugees,Refugees,class,,2023,59030
+all,Refugees,Refugees,class,,2024,178200
+all,Asylees,Asylees,class,,2015,33560
+all,Asylees,Asylees,class,,2016,37210
+all,Asylees,Asylees,class,,2017,25650
+all,Asylees,Asylees,class,,2018,30180
+all,Asylees,Asylees,class,,2019,26000
+all,Asylees,Asylees,class,,2020,19470
+all,Asylees,Asylees,class,,2021,20550
+all,Asylees,Asylees,class,,2022,53660
+all,Asylees,Asylees,class,,2023,40330
+all,Asylees,Asylees,class,,2024,41650
+all,Parolees,Parolees,class,,2015,20
+all,Parolees,Parolees,class,,2016,20
+all,Parolees,Parolees,class,,2017,30
+all,Parolees,Parolees,class,,2018,10
+all,Parolees,Parolees,class,,2019,20
+all,Parolees,Parolees,class,,2020,10
+all,Parolees,Parolees,class,,2021,10
+all,Parolees,Parolees,class,,2022,10
+all,Parolees,Parolees,class,,2023,10
+all,Parolees,Parolees,class,,2024,10
+all,Children born abroad to noncitizen residents,Children born abroad to noncitizen residents,class,,2015,400
+all,Children born abroad to noncitizen residents,Children born abroad to noncitizen residents,class,,2016,90
+all,Children born abroad to noncitizen residents,Children born abroad to noncitizen residents,class,,2017,80
+all,Children born abroad to noncitizen residents,Children born abroad to noncitizen residents,class,,2018,70
+all,Children born abroad to noncitizen residents,Children born abroad to noncitizen residents,class,,2019,60
+all,Children born abroad to noncitizen residents,Children born abroad to noncitizen residents,class,,2020,30
+all,Children born abroad to noncitizen residents,Children born abroad to noncitizen residents,class,,2021,80
+all,Children born abroad to noncitizen residents,Children born abroad to noncitizen residents,class,,2022,90
+all,Children born abroad to noncitizen residents,Children born abroad to noncitizen residents,class,,2023,610
+all,Children born abroad to noncitizen residents,Children born abroad to noncitizen residents,class,,2024,710
+all,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,class,,2015,7050
+all,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,class,,2016,12150
+all,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,class,,2017,19190
+all,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,class,,2018,10300
+all,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,class,,2019,8080
+all,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,class,,2020,9730
+all,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,class,,2021,8300
+all,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,class,,2022,11910
+all,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,class,,2023,26430
+all,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,class,,2024,43260
+all,Cancellation of removal,Cancellation of removal,class,,2015,4710
+all,Cancellation of removal,Cancellation of removal,class,,2016,3450
+all,Cancellation of removal,Cancellation of removal,class,,2017,3540
+all,Cancellation of removal,Cancellation of removal,class,,2018,4420
+all,Cancellation of removal,Cancellation of removal,class,,2019,4030
+all,Cancellation of removal,Cancellation of removal,class,,2020,3690
+all,Cancellation of removal,Cancellation of removal,class,,2021,5020
+all,Cancellation of removal,Cancellation of removal,class,,2022,4160
+all,Cancellation of removal,Cancellation of removal,class,,2023,4900
+all,Cancellation of removal,Cancellation of removal,class,,2024,4330
+all,Victims of human trafficking,Victims of human trafficking,class,,2015,970
+all,Victims of human trafficking,Victims of human trafficking,class,,2016,1070
+all,Victims of human trafficking,Victims of human trafficking,class,,2017,1320
+all,Victims of human trafficking,Victims of human trafficking,class,,2018,1210
+all,Victims of human trafficking,Victims of human trafficking,class,,2019,820
+all,Victims of human trafficking,Victims of human trafficking,class,,2020,870
+all,Victims of human trafficking,Victims of human trafficking,class,,2021,940
+all,Victims of human trafficking,Victims of human trafficking,class,,2022,710
+all,Victims of human trafficking,Victims of human trafficking,class,,2023,800
+all,Victims of human trafficking,Victims of human trafficking,class,,2024,570
+all,Victims of crimes and their immediate relatives,Victims of crimes and their immediate relatives,class,,2015,14140
+all,Victims of crimes and their immediate relatives,Victims of crimes and their immediate relatives,class,,2016,16180
+all,Victims of crimes and their immediate relatives,Victims of crimes and their immediate relatives,class,,2017,18070
+all,Victims of crimes and their immediate relatives,Victims of crimes and their immediate relatives,class,,2018,15010
+all,Victims of crimes and their immediate relatives,Victims of crimes and their immediate relatives,class,,2019,18440
+all,Victims of crimes and their immediate relatives,Victims of crimes and their immediate relatives,class,,2020,11940
+all,Victims of crimes and their immediate relatives,Victims of crimes and their immediate relatives,class,,2021,9260
+all,Victims of crimes and their immediate relatives,Victims of crimes and their immediate relatives,class,,2022,9950
+all,Victims of crimes and their immediate relatives,Victims of crimes and their immediate relatives,class,,2023,19720
+all,Victims of crimes and their immediate relatives,Victims of crimes and their immediate relatives,class,,2024,12990
+all,Other,Other,class,,2015,780
+all,Other,Other,class,,2016,570
+all,Other,Other,class,,2017,760
+all,Other,Other,class,,2018,640
+all,Other,Other,class,,2019,580
+all,Other,Other,class,,2020,530
+all,Other,Other,class,,2021,430
+all,Other,Other,class,,2022,610
+all,Other,Other,class,,2023,1140
+all,Other,Other,class,,2024,950
+adjustment of status,Total,Total,total,,2015,546000
+adjustment of status,Total,Total,total,,2016,570260
+adjustment of status,Total,Total,total,,2017,553390
+adjustment of status,Total,Total,total,,2018,572730
+adjustment of status,Total,Total,total,,2019,578050
+adjustment of status,Total,Total,total,,2020,439210
+adjustment of status,Total,Total,total,,2021,512800
+adjustment of status,Total,Total,total,,2022,552630
+adjustment of status,Total,Total,total,,2023,608260
+adjustment of status,Total,Total,total,,2024,782800
+adjustment of status,Immediate relatives of U.S. citizens,Immediate relatives of U.S. citizens,class,,2015,233380
+adjustment of status,Immediate relatives of U.S. citizens,Immediate relatives of U.S. citizens,class,,2016,261410
+adjustment of status,Immediate relatives of U.S. citizens,Immediate relatives of U.S. citizens,class,,2017,255950
+adjustment of status,Immediate relatives of U.S. citizens,Immediate relatives of U.S. citizens,class,,2018,241240
+adjustment of status,Immediate relatives of U.S. citizens,Immediate relatives of U.S. citizens,class,,2019,316170
+adjustment of status,Immediate relatives of U.S. citizens,Immediate relatives of U.S. citizens,class,,2020,210070
+adjustment of status,Immediate relatives of U.S. citizens,Immediate relatives of U.S. citizens,class,,2021,240830
+adjustment of status,Immediate relatives of U.S. citizens,Immediate relatives of U.S. citizens,class,,2022,217690
+adjustment of status,Immediate relatives of U.S. citizens,Immediate relatives of U.S. citizens,class,,2023,315830
+adjustment of status,Immediate relatives of U.S. citizens,Immediate relatives of U.S. citizens,class,,2024,403010
+adjustment of status,Immediate relatives of U.S. citizens > Spouses,Spouses,subclass,Immediate relatives of U.S. citizens,2015,160580
+adjustment of status,Immediate relatives of U.S. citizens > Spouses,Spouses,subclass,Immediate relatives of U.S. citizens,2016,173750
+adjustment of status,Immediate relatives of U.S. citizens > Spouses,Spouses,subclass,Immediate relatives of U.S. citizens,2017,179350
+adjustment of status,Immediate relatives of U.S. citizens > Spouses,Spouses,subclass,Immediate relatives of U.S. citizens,2018,158420
+adjustment of status,Immediate relatives of U.S. citizens > Spouses,Spouses,subclass,Immediate relatives of U.S. citizens,2019,220070
+adjustment of status,Immediate relatives of U.S. citizens > Spouses,Spouses,subclass,Immediate relatives of U.S. citizens,2020,140340
+adjustment of status,Immediate relatives of U.S. citizens > Spouses,Spouses,subclass,Immediate relatives of U.S. citizens,2021,172610
+adjustment of status,Immediate relatives of U.S. citizens > Spouses,Spouses,subclass,Immediate relatives of U.S. citizens,2022,151450
+adjustment of status,Immediate relatives of U.S. citizens > Spouses,Spouses,subclass,Immediate relatives of U.S. citizens,2023,190650
+adjustment of status,Immediate relatives of U.S. citizens > Spouses,Spouses,subclass,Immediate relatives of U.S. citizens,2024,244170
+adjustment of status,Immediate relatives of U.S. citizens > Children,Children,subclass,Immediate relatives of U.S. citizens,2015,16480
+adjustment of status,Immediate relatives of U.S. citizens > Children,Children,subclass,Immediate relatives of U.S. citizens,2016,18020
+adjustment of status,Immediate relatives of U.S. citizens > Children,Children,subclass,Immediate relatives of U.S. citizens,2017,17260
+adjustment of status,Immediate relatives of U.S. citizens > Children,Children,subclass,Immediate relatives of U.S. citizens,2018,17290
+adjustment of status,Immediate relatives of U.S. citizens > Children,Children,subclass,Immediate relatives of U.S. citizens,2019,21210
+adjustment of status,Immediate relatives of U.S. citizens > Children,Children,subclass,Immediate relatives of U.S. citizens,2020,14400
+adjustment of status,Immediate relatives of U.S. citizens > Children,Children,subclass,Immediate relatives of U.S. citizens,2021,17530
+adjustment of status,Immediate relatives of U.S. citizens > Children,Children,subclass,Immediate relatives of U.S. citizens,2022,14470
+adjustment of status,Immediate relatives of U.S. citizens > Children,Children,subclass,Immediate relatives of U.S. citizens,2023,19490
+adjustment of status,Immediate relatives of U.S. citizens > Children,Children,subclass,Immediate relatives of U.S. citizens,2024,24570
+adjustment of status,Immediate relatives of U.S. citizens > Parents,Parents,subclass,Immediate relatives of U.S. citizens,2015,56330
+adjustment of status,Immediate relatives of U.S. citizens > Parents,Parents,subclass,Immediate relatives of U.S. citizens,2016,69640
+adjustment of status,Immediate relatives of U.S. citizens > Parents,Parents,subclass,Immediate relatives of U.S. citizens,2017,59350
+adjustment of status,Immediate relatives of U.S. citizens > Parents,Parents,subclass,Immediate relatives of U.S. citizens,2018,65530
+adjustment of status,Immediate relatives of U.S. citizens > Parents,Parents,subclass,Immediate relatives of U.S. citizens,2019,74890
+adjustment of status,Immediate relatives of U.S. citizens > Parents,Parents,subclass,Immediate relatives of U.S. citizens,2020,55340
+adjustment of status,Immediate relatives of U.S. citizens > Parents,Parents,subclass,Immediate relatives of U.S. citizens,2021,50690
+adjustment of status,Immediate relatives of U.S. citizens > Parents,Parents,subclass,Immediate relatives of U.S. citizens,2022,51780
+adjustment of status,Immediate relatives of U.S. citizens > Parents,Parents,subclass,Immediate relatives of U.S. citizens,2023,105690
+adjustment of status,Immediate relatives of U.S. citizens > Parents,Parents,subclass,Immediate relatives of U.S. citizens,2024,134270
+adjustment of status,Family-sponsored preferences,Family-sponsored preferences,class,,2015,17080
+adjustment of status,Family-sponsored preferences,Family-sponsored preferences,class,,2016,15430
+adjustment of status,Family-sponsored preferences,Family-sponsored preferences,class,,2017,13820
+adjustment of status,Family-sponsored preferences,Family-sponsored preferences,class,,2018,12740
+adjustment of status,Family-sponsored preferences,Family-sponsored preferences,class,,2019,19480
+adjustment of status,Family-sponsored preferences,Family-sponsored preferences,class,,2020,13960
+adjustment of status,Family-sponsored preferences,Family-sponsored preferences,class,,2021,21500
+adjustment of status,Family-sponsored preferences,Family-sponsored preferences,class,,2022,12430
+adjustment of status,Family-sponsored preferences,Family-sponsored preferences,class,,2023,10940
+adjustment of status,Family-sponsored preferences,Family-sponsored preferences,class,,2024,10410
+adjustment of status,Family-sponsored preferences > First: Unmarried sons/daughters of U.S. citizens and their children,First: Unmarried sons/daughters of U.S. citizens and their children,subclass,Family-sponsored preferences,2015,2560
+adjustment of status,Family-sponsored preferences > First: Unmarried sons/daughters of U.S. citizens and their children,First: Unmarried sons/daughters of U.S. citizens and their children,subclass,Family-sponsored preferences,2016,2030
+adjustment of status,Family-sponsored preferences > First: Unmarried sons/daughters of U.S. citizens and their children,First: Unmarried sons/daughters of U.S. citizens and their children,subclass,Family-sponsored preferences,2017,2030
+adjustment of status,Family-sponsored preferences > First: Unmarried sons/daughters of U.S. citizens and their children,First: Unmarried sons/daughters of U.S. citizens and their children,subclass,Family-sponsored preferences,2018,2020
+adjustment of status,Family-sponsored preferences > First: Unmarried sons/daughters of U.S. citizens and their children,First: Unmarried sons/daughters of U.S. citizens and their children,subclass,Family-sponsored preferences,2019,3720
+adjustment of status,Family-sponsored preferences > First: Unmarried sons/daughters of U.S. citizens and their children,First: Unmarried sons/daughters of U.S. citizens and their children,subclass,Family-sponsored preferences,2020,2250
+adjustment of status,Family-sponsored preferences > First: Unmarried sons/daughters of U.S. citizens and their children,First: Unmarried sons/daughters of U.S. citizens and their children,subclass,Family-sponsored preferences,2021,2540
+adjustment of status,Family-sponsored preferences > First: Unmarried sons/daughters of U.S. citizens and their children,First: Unmarried sons/daughters of U.S. citizens and their children,subclass,Family-sponsored preferences,2022,1390
+adjustment of status,Family-sponsored preferences > First: Unmarried sons/daughters of U.S. citizens and their children,First: Unmarried sons/daughters of U.S. citizens and their children,subclass,Family-sponsored preferences,2023,1310
+adjustment of status,Family-sponsored preferences > First: Unmarried sons/daughters of U.S. citizens and their children,First: Unmarried sons/daughters of U.S. citizens and their children,subclass,Family-sponsored preferences,2024,1890
+adjustment of status,"Family-sponsored preferences > Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents","Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents",subclass,Family-sponsored preferences,2015,7030
+adjustment of status,"Family-sponsored preferences > Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents","Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents",subclass,Family-sponsored preferences,2016,6860
+adjustment of status,"Family-sponsored preferences > Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents","Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents",subclass,Family-sponsored preferences,2017,5980
+adjustment of status,"Family-sponsored preferences > Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents","Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents",subclass,Family-sponsored preferences,2018,4480
+adjustment of status,"Family-sponsored preferences > Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents","Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents",subclass,Family-sponsored preferences,2019,8380
+adjustment of status,"Family-sponsored preferences > Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents","Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents",subclass,Family-sponsored preferences,2020,7510
+adjustment of status,"Family-sponsored preferences > Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents","Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents",subclass,Family-sponsored preferences,2021,14720
+adjustment of status,"Family-sponsored preferences > Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents","Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents",subclass,Family-sponsored preferences,2022,7750
+adjustment of status,"Family-sponsored preferences > Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents","Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents",subclass,Family-sponsored preferences,2023,5700
+adjustment of status,"Family-sponsored preferences > Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents","Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents",subclass,Family-sponsored preferences,2024,4010
+adjustment of status,Family-sponsored preferences > Third: Married sons/daughters of U.S. citizens and their spouses and children,Third: Married sons/daughters of U.S. citizens and their spouses and children,subclass,Family-sponsored preferences,2015,2560
+adjustment of status,Family-sponsored preferences > Third: Married sons/daughters of U.S. citizens and their spouses and children,Third: Married sons/daughters of U.S. citizens and their spouses and children,subclass,Family-sponsored preferences,2016,2110
+adjustment of status,Family-sponsored preferences > Third: Married sons/daughters of U.S. citizens and their spouses and children,Third: Married sons/daughters of U.S. citizens and their spouses and children,subclass,Family-sponsored preferences,2017,2130
+adjustment of status,Family-sponsored preferences > Third: Married sons/daughters of U.S. citizens and their spouses and children,Third: Married sons/daughters of U.S. citizens and their spouses and children,subclass,Family-sponsored preferences,2018,1560
+adjustment of status,Family-sponsored preferences > Third: Married sons/daughters of U.S. citizens and their spouses and children,Third: Married sons/daughters of U.S. citizens and their spouses and children,subclass,Family-sponsored preferences,2019,2360
+adjustment of status,Family-sponsored preferences > Third: Married sons/daughters of U.S. citizens and their spouses and children,Third: Married sons/daughters of U.S. citizens and their spouses and children,subclass,Family-sponsored preferences,2020,1460
+adjustment of status,Family-sponsored preferences > Third: Married sons/daughters of U.S. citizens and their spouses and children,Third: Married sons/daughters of U.S. citizens and their spouses and children,subclass,Family-sponsored preferences,2021,1850
+adjustment of status,Family-sponsored preferences > Third: Married sons/daughters of U.S. citizens and their spouses and children,Third: Married sons/daughters of U.S. citizens and their spouses and children,subclass,Family-sponsored preferences,2022,1710
+adjustment of status,Family-sponsored preferences > Third: Married sons/daughters of U.S. citizens and their spouses and children,Third: Married sons/daughters of U.S. citizens and their spouses and children,subclass,Family-sponsored preferences,2023,1830
+adjustment of status,Family-sponsored preferences > Third: Married sons/daughters of U.S. citizens and their spouses and children,Third: Married sons/daughters of U.S. citizens and their spouses and children,subclass,Family-sponsored preferences,2024,2020
+adjustment of status,Family-sponsored preferences > Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,subclass,Family-sponsored preferences,2015,4930
+adjustment of status,Family-sponsored preferences > Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,subclass,Family-sponsored preferences,2016,4440
+adjustment of status,Family-sponsored preferences > Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,subclass,Family-sponsored preferences,2017,3690
+adjustment of status,Family-sponsored preferences > Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,subclass,Family-sponsored preferences,2018,4670
+adjustment of status,Family-sponsored preferences > Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,subclass,Family-sponsored preferences,2019,5010
+adjustment of status,Family-sponsored preferences > Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,subclass,Family-sponsored preferences,2020,2740
+adjustment of status,Family-sponsored preferences > Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,subclass,Family-sponsored preferences,2021,2390
+adjustment of status,Family-sponsored preferences > Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,subclass,Family-sponsored preferences,2022,1570
+adjustment of status,Family-sponsored preferences > Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,subclass,Family-sponsored preferences,2023,2100
+adjustment of status,Family-sponsored preferences > Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,subclass,Family-sponsored preferences,2024,2490
+adjustment of status,Employment-based preferences,Employment-based preferences,class,,2015,122150
+adjustment of status,Employment-based preferences,Employment-based preferences,class,,2016,114020
+adjustment of status,Employment-based preferences,Employment-based preferences,class,,2017,113520
+adjustment of status,Employment-based preferences,Employment-based preferences,class,,2018,110950
+adjustment of status,Employment-based preferences,Employment-based preferences,class,,2019,111020
+adjustment of status,Employment-based preferences,Employment-based preferences,class,,2020,133740
+adjustment of status,Employment-based preferences,Employment-based preferences,class,,2021,177060
+adjustment of status,Employment-based preferences,Employment-based preferences,class,,2022,221370
+adjustment of status,Employment-based preferences,Employment-based preferences,class,,2023,146880
+adjustment of status,Employment-based preferences,Employment-based preferences,class,,2024,118410
+adjustment of status,Employment-based preferences > First: Priority workers,First: Priority workers,subclass,Employment-based preferences,2015,39940
+adjustment of status,Employment-based preferences > First: Priority workers,First: Priority workers,subclass,Employment-based preferences,2016,40490
+adjustment of status,Employment-based preferences > First: Priority workers,First: Priority workers,subclass,Employment-based preferences,2017,38530
+adjustment of status,Employment-based preferences > First: Priority workers,First: Priority workers,subclass,Employment-based preferences,2018,35560
+adjustment of status,Employment-based preferences > First: Priority workers,First: Priority workers,subclass,Employment-based preferences,2019,37320
+adjustment of status,Employment-based preferences > First: Priority workers,First: Priority workers,subclass,Employment-based preferences,2020,46100
+adjustment of status,Employment-based preferences > First: Priority workers,First: Priority workers,subclass,Employment-based preferences,2021,60660
+adjustment of status,Employment-based preferences > First: Priority workers,First: Priority workers,subclass,Employment-based preferences,2022,47340
+adjustment of status,Employment-based preferences > First: Priority workers,First: Priority workers,subclass,Employment-based preferences,2023,52180
+adjustment of status,Employment-based preferences > First: Priority workers,First: Priority workers,subclass,Employment-based preferences,2024,41900
+adjustment of status,Employment-based preferences > Second: Professionals with advanced degrees or persons of exceptional ability,Second: Professionals with advanced degrees or persons of exceptional ability,subclass,Employment-based preferences,2015,42560
+adjustment of status,Employment-based preferences > Second: Professionals with advanced degrees or persons of exceptional ability,Second: Professionals with advanced degrees or persons of exceptional ability,subclass,Employment-based preferences,2016,36570
+adjustment of status,Employment-based preferences > Second: Professionals with advanced degrees or persons of exceptional ability,Second: Professionals with advanced degrees or persons of exceptional ability,subclass,Employment-based preferences,2017,36270
+adjustment of status,Employment-based preferences > Second: Professionals with advanced degrees or persons of exceptional ability,Second: Professionals with advanced degrees or persons of exceptional ability,subclass,Employment-based preferences,2018,37010
+adjustment of status,Employment-based preferences > Second: Professionals with advanced degrees or persons of exceptional ability,Second: Professionals with advanced degrees or persons of exceptional ability,subclass,Employment-based preferences,2019,36150
+adjustment of status,Employment-based preferences > Second: Professionals with advanced degrees or persons of exceptional ability,Second: Professionals with advanced degrees or persons of exceptional ability,subclass,Employment-based preferences,2020,41260
+adjustment of status,Employment-based preferences > Second: Professionals with advanced degrees or persons of exceptional ability,Second: Professionals with advanced degrees or persons of exceptional ability,subclass,Employment-based preferences,2021,58870
+adjustment of status,Employment-based preferences > Second: Professionals with advanced degrees or persons of exceptional ability,Second: Professionals with advanced degrees or persons of exceptional ability,subclass,Employment-based preferences,2022,103880
+adjustment of status,Employment-based preferences > Second: Professionals with advanced degrees or persons of exceptional ability,Second: Professionals with advanced degrees or persons of exceptional ability,subclass,Employment-based preferences,2023,50090
+adjustment of status,Employment-based preferences > Second: Professionals with advanced degrees or persons of exceptional ability,Second: Professionals with advanced degrees or persons of exceptional ability,subclass,Employment-based preferences,2024,36260
+adjustment of status,"Employment-based preferences > Third: Skilled workers, professionals, and unskilled workers","Third: Skilled workers, professionals, and unskilled workers",subclass,Employment-based preferences,2015,29700
+adjustment of status,"Employment-based preferences > Third: Skilled workers, professionals, and unskilled workers","Third: Skilled workers, professionals, and unskilled workers",subclass,Employment-based preferences,2016,26930
+adjustment of status,"Employment-based preferences > Third: Skilled workers, professionals, and unskilled workers","Third: Skilled workers, professionals, and unskilled workers",subclass,Employment-based preferences,2017,29430
+adjustment of status,"Employment-based preferences > Third: Skilled workers, professionals, and unskilled workers","Third: Skilled workers, professionals, and unskilled workers",subclass,Employment-based preferences,2018,28750
+adjustment of status,"Employment-based preferences > Third: Skilled workers, professionals, and unskilled workers","Third: Skilled workers, professionals, and unskilled workers",subclass,Employment-based preferences,2019,28330
+adjustment of status,"Employment-based preferences > Third: Skilled workers, professionals, and unskilled workers","Third: Skilled workers, professionals, and unskilled workers",subclass,Employment-based preferences,2020,35820
+adjustment of status,"Employment-based preferences > Third: Skilled workers, professionals, and unskilled workers","Third: Skilled workers, professionals, and unskilled workers",subclass,Employment-based preferences,2021,43400
+adjustment of status,"Employment-based preferences > Third: Skilled workers, professionals, and unskilled workers","Third: Skilled workers, professionals, and unskilled workers",subclass,Employment-based preferences,2022,49260
+adjustment of status,"Employment-based preferences > Third: Skilled workers, professionals, and unskilled workers","Third: Skilled workers, professionals, and unskilled workers",subclass,Employment-based preferences,2023,30140
+adjustment of status,"Employment-based preferences > Third: Skilled workers, professionals, and unskilled workers","Third: Skilled workers, professionals, and unskilled workers",subclass,Employment-based preferences,2024,25100
+adjustment of status,Employment-based preferences > Fourth: Certain special immigrants,Fourth: Certain special immigrants,subclass,Employment-based preferences,2015,8970
+adjustment of status,Employment-based preferences > Fourth: Certain special immigrants,Fourth: Certain special immigrants,subclass,Employment-based preferences,2016,8640
+adjustment of status,Employment-based preferences > Fourth: Certain special immigrants,Fourth: Certain special immigrants,subclass,Employment-based preferences,2017,7670
+adjustment of status,Employment-based preferences > Fourth: Certain special immigrants,Fourth: Certain special immigrants,subclass,Employment-based preferences,2018,7940
+adjustment of status,Employment-based preferences > Fourth: Certain special immigrants,Fourth: Certain special immigrants,subclass,Employment-based preferences,2019,7600
+adjustment of status,Employment-based preferences > Fourth: Certain special immigrants,Fourth: Certain special immigrants,subclass,Employment-based preferences,2020,9340
+adjustment of status,Employment-based preferences > Fourth: Certain special immigrants,Fourth: Certain special immigrants,subclass,Employment-based preferences,2021,13170
+adjustment of status,Employment-based preferences > Fourth: Certain special immigrants,Fourth: Certain special immigrants,subclass,Employment-based preferences,2022,16900
+adjustment of status,Employment-based preferences > Fourth: Certain special immigrants,Fourth: Certain special immigrants,subclass,Employment-based preferences,2023,12980
+adjustment of status,Employment-based preferences > Fourth: Certain special immigrants,Fourth: Certain special immigrants,subclass,Employment-based preferences,2024,11940
+adjustment of status,Employment-based preferences > Fifth: Employment creation (investors),Fifth: Employment creation (investors),subclass,Employment-based preferences,2015,990
+adjustment of status,Employment-based preferences > Fifth: Employment creation (investors),Fifth: Employment creation (investors),subclass,Employment-based preferences,2016,1400
+adjustment of status,Employment-based preferences > Fifth: Employment creation (investors),Fifth: Employment creation (investors),subclass,Employment-based preferences,2017,1630
+adjustment of status,Employment-based preferences > Fifth: Employment creation (investors),Fifth: Employment creation (investors),subclass,Employment-based preferences,2018,1700
+adjustment of status,Employment-based preferences > Fifth: Employment creation (investors),Fifth: Employment creation (investors),subclass,Employment-based preferences,2019,1610
+adjustment of status,Employment-based preferences > Fifth: Employment creation (investors),Fifth: Employment creation (investors),subclass,Employment-based preferences,2020,1210
+adjustment of status,Employment-based preferences > Fifth: Employment creation (investors),Fifth: Employment creation (investors),subclass,Employment-based preferences,2021,960
+adjustment of status,Employment-based preferences > Fifth: Employment creation (investors),Fifth: Employment creation (investors),subclass,Employment-based preferences,2022,4000
+adjustment of status,Employment-based preferences > Fifth: Employment creation (investors),Fifth: Employment creation (investors),subclass,Employment-based preferences,2023,1480
+adjustment of status,Employment-based preferences > Fifth: Employment creation (investors),Fifth: Employment creation (investors),subclass,Employment-based preferences,2024,3220
+adjustment of status,Diversity,Diversity,class,,2015,1290
+adjustment of status,Diversity,Diversity,class,,2016,1070
+adjustment of status,Diversity,Diversity,class,,2017,960
+adjustment of status,Diversity,Diversity,class,,2018,1140
+adjustment of status,Diversity,Diversity,class,,2019,1030
+adjustment of status,Diversity,Diversity,class,,2020,870
+adjustment of status,Diversity,Diversity,class,,2021,1590
+adjustment of status,Diversity,Diversity,class,,2022,1570
+adjustment of status,Diversity,Diversity,class,,2023,930
+adjustment of status,Diversity,Diversity,class,,2024,1240
+adjustment of status,Refugees,Refugees,class,,2015,118430
+adjustment of status,Refugees,Refugees,class,,2016,120220
+adjustment of status,Refugees,Refugees,class,,2017,120360
+adjustment of status,Refugees,Refugees,class,,2018,155730
+adjustment of status,Refugees,Refugees,class,,2019,80910
+adjustment of status,Refugees,Refugees,class,,2020,44400
+adjustment of status,Refugees,Refugees,class,,2021,35850
+adjustment of status,Refugees,Refugees,class,,2022,29420
+adjustment of status,Refugees,Refugees,class,,2023,59030
+adjustment of status,Refugees,Refugees,class,,2024,178200
+adjustment of status,Asylees,Asylees,class,,2015,33560
+adjustment of status,Asylees,Asylees,class,,2016,37210
+adjustment of status,Asylees,Asylees,class,,2017,25650
+adjustment of status,Asylees,Asylees,class,,2018,30180
+adjustment of status,Asylees,Asylees,class,,2019,26000
+adjustment of status,Asylees,Asylees,class,,2020,19470
+adjustment of status,Asylees,Asylees,class,,2021,20550
+adjustment of status,Asylees,Asylees,class,,2022,53660
+adjustment of status,Asylees,Asylees,class,,2023,40330
+adjustment of status,Asylees,Asylees,class,,2024,41650
+adjustment of status,Parolees,Parolees,class,,2015,20
+adjustment of status,Parolees,Parolees,class,,2016,20
+adjustment of status,Parolees,Parolees,class,,2017,30
+adjustment of status,Parolees,Parolees,class,,2018,10
+adjustment of status,Parolees,Parolees,class,,2019,20
+adjustment of status,Parolees,Parolees,class,,2020,10
+adjustment of status,Parolees,Parolees,class,,2021,10
+adjustment of status,Parolees,Parolees,class,,2022,10
+adjustment of status,Parolees,Parolees,class,,2023,10
+adjustment of status,Parolees,Parolees,class,,2024,10
+adjustment of status,Children born abroad to noncitizen residents,Children born abroad to noncitizen residents,class,,2015,0
+adjustment of status,Children born abroad to noncitizen residents,Children born abroad to noncitizen residents,class,,2016,0
+adjustment of status,Children born abroad to noncitizen residents,Children born abroad to noncitizen residents,class,,2017,0
+adjustment of status,Children born abroad to noncitizen residents,Children born abroad to noncitizen residents,class,,2018,0
+adjustment of status,Children born abroad to noncitizen residents,Children born abroad to noncitizen residents,class,,2019,0
+adjustment of status,Children born abroad to noncitizen residents,Children born abroad to noncitizen residents,class,,2020,0
+adjustment of status,Children born abroad to noncitizen residents,Children born abroad to noncitizen residents,class,,2021,0
+adjustment of status,Children born abroad to noncitizen residents,Children born abroad to noncitizen residents,class,,2022,0
+adjustment of status,Children born abroad to noncitizen residents,Children born abroad to noncitizen residents,class,,2023,0
+adjustment of status,Children born abroad to noncitizen residents,Children born abroad to noncitizen residents,class,,2024,0
+adjustment of status,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,class,,2015,30
+adjustment of status,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,class,,2016,20
+adjustment of status,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,class,,2017,50
+adjustment of status,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,class,,2018,30
+adjustment of status,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,class,,2019,20
+adjustment of status,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,class,,2020,0
+adjustment of status,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,class,,2021,40
+adjustment of status,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,class,,2022,1470
+adjustment of status,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,class,,2023,8530
+adjustment of status,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,class,,2024,11760
+adjustment of status,Cancellation of removal,Cancellation of removal,class,,2015,4710
+adjustment of status,Cancellation of removal,Cancellation of removal,class,,2016,3450
+adjustment of status,Cancellation of removal,Cancellation of removal,class,,2017,3540
+adjustment of status,Cancellation of removal,Cancellation of removal,class,,2018,4420
+adjustment of status,Cancellation of removal,Cancellation of removal,class,,2019,4030
+adjustment of status,Cancellation of removal,Cancellation of removal,class,,2020,3690
+adjustment of status,Cancellation of removal,Cancellation of removal,class,,2021,5020
+adjustment of status,Cancellation of removal,Cancellation of removal,class,,2022,4160
+adjustment of status,Cancellation of removal,Cancellation of removal,class,,2023,4900
+adjustment of status,Cancellation of removal,Cancellation of removal,class,,2024,4330
+adjustment of status,Victims of human trafficking,Victims of human trafficking,class,,2015,970
+adjustment of status,Victims of human trafficking,Victims of human trafficking,class,,2016,1070
+adjustment of status,Victims of human trafficking,Victims of human trafficking,class,,2017,1320
+adjustment of status,Victims of human trafficking,Victims of human trafficking,class,,2018,1210
+adjustment of status,Victims of human trafficking,Victims of human trafficking,class,,2019,820
+adjustment of status,Victims of human trafficking,Victims of human trafficking,class,,2020,870
+adjustment of status,Victims of human trafficking,Victims of human trafficking,class,,2021,940
+adjustment of status,Victims of human trafficking,Victims of human trafficking,class,,2022,710
+adjustment of status,Victims of human trafficking,Victims of human trafficking,class,,2023,800
+adjustment of status,Victims of human trafficking,Victims of human trafficking,class,,2024,570
+adjustment of status,Victims of crimes and their immediate relatives,Victims of crimes and their immediate relatives,class,,2015,14110
+adjustment of status,Victims of crimes and their immediate relatives,Victims of crimes and their immediate relatives,class,,2016,16150
+adjustment of status,Victims of crimes and their immediate relatives,Victims of crimes and their immediate relatives,class,,2017,17990
+adjustment of status,Victims of crimes and their immediate relatives,Victims of crimes and their immediate relatives,class,,2018,14910
+adjustment of status,Victims of crimes and their immediate relatives,Victims of crimes and their immediate relatives,class,,2019,18330
+adjustment of status,Victims of crimes and their immediate relatives,Victims of crimes and their immediate relatives,class,,2020,11890
+adjustment of status,Victims of crimes and their immediate relatives,Victims of crimes and their immediate relatives,class,,2021,9220
+adjustment of status,Victims of crimes and their immediate relatives,Victims of crimes and their immediate relatives,class,,2022,9870
+adjustment of status,Victims of crimes and their immediate relatives,Victims of crimes and their immediate relatives,class,,2023,19620
+adjustment of status,Victims of crimes and their immediate relatives,Victims of crimes and their immediate relatives,class,,2024,12920
+adjustment of status,Other,Other,class,,2015,260
+adjustment of status,Other,Other,class,,2016,200
+adjustment of status,Other,Other,class,,2017,210
+adjustment of status,Other,Other,class,,2018,170
+adjustment of status,Other,Other,class,,2019,230
+adjustment of status,Other,Other,class,,2020,240
+adjustment of status,Other,Other,class,,2021,200
+adjustment of status,Other,Other,class,,2022,270
+adjustment of status,Other,Other,class,,2023,460
+adjustment of status,Other,Other,class,,2024,300
+new arrival,Total,Total,total,,2015,505030
+new arrival,Total,Total,total,,2016,613250
+new arrival,Total,Total,total,,2017,573770
+new arrival,Total,Total,total,,2018,523880
+new arrival,Total,Total,total,,2019,453720
+new arrival,Total,Total,total,,2020,268150
+new arrival,Total,Total,total,,2021,227210
+new arrival,Total,Total,total,,2022,465720
+new arrival,Total,Total,total,,2023,564660
+new arrival,Total,Total,total,,2024,581290
+new arrival,Immediate relatives of U.S. citizens,Immediate relatives of U.S. citizens,class,,2015,231690
+new arrival,Immediate relatives of U.S. citizens,Immediate relatives of U.S. citizens,class,,2016,305300
+new arrival,Immediate relatives of U.S. citizens,Immediate relatives of U.S. citizens,class,,2017,260550
+new arrival,Immediate relatives of U.S. citizens,Immediate relatives of U.S. citizens,class,,2018,237720
+new arrival,Immediate relatives of U.S. citizens,Immediate relatives of U.S. citizens,class,,2019,189590
+new arrival,Immediate relatives of U.S. citizens,Immediate relatives of U.S. citizens,class,,2020,111070
+new arrival,Immediate relatives of U.S. citizens,Immediate relatives of U.S. citizens,class,,2021,144570
+new arrival,Immediate relatives of U.S. citizens,Immediate relatives of U.S. citizens,class,,2022,210580
+new arrival,Immediate relatives of U.S. citizens,Immediate relatives of U.S. citizens,class,,2023,235760
+new arrival,Immediate relatives of U.S. citizens,Immediate relatives of U.S. citizens,class,,2024,269230
+new arrival,Immediate relatives of U.S. citizens > Spouses,Spouses,subclass,Immediate relatives of U.S. citizens,2015,104790
+new arrival,Immediate relatives of U.S. citizens > Spouses,Spouses,subclass,Immediate relatives of U.S. citizens,2016,130610
+new arrival,Immediate relatives of U.S. citizens > Spouses,Spouses,subclass,Immediate relatives of U.S. citizens,2017,113560
+new arrival,Immediate relatives of U.S. citizens > Spouses,Spouses,subclass,Immediate relatives of U.S. citizens,2018,109730
+new arrival,Immediate relatives of U.S. citizens > Spouses,Spouses,subclass,Immediate relatives of U.S. citizens,2019,84260
+new arrival,Immediate relatives of U.S. citizens > Spouses,Spouses,subclass,Immediate relatives of U.S. citizens,2020,55380
+new arrival,Immediate relatives of U.S. citizens > Spouses,Spouses,subclass,Immediate relatives of U.S. citizens,2021,79220
+new arrival,Immediate relatives of U.S. citizens > Spouses,Spouses,subclass,Immediate relatives of U.S. citizens,2022,87180
+new arrival,Immediate relatives of U.S. citizens > Spouses,Spouses,subclass,Immediate relatives of U.S. citizens,2023,85440
+new arrival,Immediate relatives of U.S. citizens > Spouses,Spouses,subclass,Immediate relatives of U.S. citizens,2024,98830
+new arrival,Immediate relatives of U.S. citizens > Children,Children,subclass,Immediate relatives of U.S. citizens,2015,50270
+new arrival,Immediate relatives of U.S. citizens > Children,Children,subclass,Immediate relatives of U.S. citizens,2016,70470
+new arrival,Immediate relatives of U.S. citizens > Children,Children,subclass,Immediate relatives of U.S. citizens,2017,57730
+new arrival,Immediate relatives of U.S. citizens > Children,Children,subclass,Immediate relatives of U.S. citizens,2018,49500
+new arrival,Immediate relatives of U.S. citizens > Children,Children,subclass,Immediate relatives of U.S. citizens,2019,40090
+new arrival,Immediate relatives of U.S. citizens > Children,Children,subclass,Immediate relatives of U.S. citizens,2020,22980
+new arrival,Immediate relatives of U.S. citizens > Children,Children,subclass,Immediate relatives of U.S. citizens,2021,35530
+new arrival,Immediate relatives of U.S. citizens > Children,Children,subclass,Immediate relatives of U.S. citizens,2022,42670
+new arrival,Immediate relatives of U.S. citizens > Children,Children,subclass,Immediate relatives of U.S. citizens,2023,47660
+new arrival,Immediate relatives of U.S. citizens > Children,Children,subclass,Immediate relatives of U.S. citizens,2024,52110
+new arrival,Immediate relatives of U.S. citizens > Parents,Parents,subclass,Immediate relatives of U.S. citizens,2015,76630
+new arrival,Immediate relatives of U.S. citizens > Parents,Parents,subclass,Immediate relatives of U.S. citizens,2016,104220
+new arrival,Immediate relatives of U.S. citizens > Parents,Parents,subclass,Immediate relatives of U.S. citizens,2017,89260
+new arrival,Immediate relatives of U.S. citizens > Parents,Parents,subclass,Immediate relatives of U.S. citizens,2018,78490
+new arrival,Immediate relatives of U.S. citizens > Parents,Parents,subclass,Immediate relatives of U.S. citizens,2019,65240
+new arrival,Immediate relatives of U.S. citizens > Parents,Parents,subclass,Immediate relatives of U.S. citizens,2020,32710
+new arrival,Immediate relatives of U.S. citizens > Parents,Parents,subclass,Immediate relatives of U.S. citizens,2021,29820
+new arrival,Immediate relatives of U.S. citizens > Parents,Parents,subclass,Immediate relatives of U.S. citizens,2022,80730
+new arrival,Immediate relatives of U.S. citizens > Parents,Parents,subclass,Immediate relatives of U.S. citizens,2023,102660
+new arrival,Immediate relatives of U.S. citizens > Parents,Parents,subclass,Immediate relatives of U.S. citizens,2024,118300
+new arrival,Family-sponsored preferences,Family-sponsored preferences,class,,2015,196840
+new arrival,Family-sponsored preferences,Family-sponsored preferences,class,,2016,222650
+new arrival,Family-sponsored preferences,Family-sponsored preferences,class,,2017,218410
+new arrival,Family-sponsored preferences,Family-sponsored preferences,class,,2018,203830
+new arrival,Family-sponsored preferences,Family-sponsored preferences,class,,2019,184660
+new arrival,Family-sponsored preferences,Family-sponsored preferences,class,,2020,107600
+new arrival,Family-sponsored preferences,Family-sponsored preferences,class,,2021,44190
+new arrival,Family-sponsored preferences,Family-sponsored preferences,class,,2022,153620
+new arrival,Family-sponsored preferences,Family-sponsored preferences,class,,2023,193300
+new arrival,Family-sponsored preferences,Family-sponsored preferences,class,,2024,177770
+new arrival,Family-sponsored preferences > First: Unmarried sons/daughters of U.S. citizens and their children,First: Unmarried sons/daughters of U.S. citizens and their children,subclass,Family-sponsored preferences,2015,21980
+new arrival,Family-sponsored preferences > First: Unmarried sons/daughters of U.S. citizens and their children,First: Unmarried sons/daughters of U.S. citizens and their children,subclass,Family-sponsored preferences,2016,20050
+new arrival,Family-sponsored preferences > First: Unmarried sons/daughters of U.S. citizens and their children,First: Unmarried sons/daughters of U.S. citizens and their children,subclass,Family-sponsored preferences,2017,24190
+new arrival,Family-sponsored preferences > First: Unmarried sons/daughters of U.S. citizens and their children,First: Unmarried sons/daughters of U.S. citizens and their children,subclass,Family-sponsored preferences,2018,25230
+new arrival,Family-sponsored preferences > First: Unmarried sons/daughters of U.S. citizens and their children,First: Unmarried sons/daughters of U.S. citizens and their children,subclass,Family-sponsored preferences,2019,20780
+new arrival,Family-sponsored preferences > First: Unmarried sons/daughters of U.S. citizens and their children,First: Unmarried sons/daughters of U.S. citizens and their children,subclass,Family-sponsored preferences,2020,9130
+new arrival,Family-sponsored preferences > First: Unmarried sons/daughters of U.S. citizens and their children,First: Unmarried sons/daughters of U.S. citizens and their children,subclass,Family-sponsored preferences,2021,4300
+new arrival,Family-sponsored preferences > First: Unmarried sons/daughters of U.S. citizens and their children,First: Unmarried sons/daughters of U.S. citizens and their children,subclass,Family-sponsored preferences,2022,16370
+new arrival,Family-sponsored preferences > First: Unmarried sons/daughters of U.S. citizens and their children,First: Unmarried sons/daughters of U.S. citizens and their children,subclass,Family-sponsored preferences,2023,22380
+new arrival,Family-sponsored preferences > First: Unmarried sons/daughters of U.S. citizens and their children,First: Unmarried sons/daughters of U.S. citizens and their children,subclass,Family-sponsored preferences,2024,20250
+new arrival,"Family-sponsored preferences > Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents","Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents",subclass,Family-sponsored preferences,2015,97860
+new arrival,"Family-sponsored preferences > Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents","Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents",subclass,Family-sponsored preferences,2016,114410
+new arrival,"Family-sponsored preferences > Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents","Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents",subclass,Family-sponsored preferences,2017,107520
+new arrival,"Family-sponsored preferences > Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents","Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents",subclass,Family-sponsored preferences,2018,105360
+new arrival,"Family-sponsored preferences > Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents","Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents",subclass,Family-sponsored preferences,2019,85020
+new arrival,"Family-sponsored preferences > Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents","Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents",subclass,Family-sponsored preferences,2020,44190
+new arrival,"Family-sponsored preferences > Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents","Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents",subclass,Family-sponsored preferences,2021,24410
+new arrival,"Family-sponsored preferences > Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents","Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents",subclass,Family-sponsored preferences,2022,82100
+new arrival,"Family-sponsored preferences > Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents","Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents",subclass,Family-sponsored preferences,2023,110860
+new arrival,"Family-sponsored preferences > Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents","Second: Spouses, children, and unmarried sons/daughters of lawful permanent residents",subclass,Family-sponsored preferences,2024,83410
+new arrival,Family-sponsored preferences > Third: Married sons/daughters of U.S. citizens and their spouses and children,Third: Married sons/daughters of U.S. citizens and their spouses and children,subclass,Family-sponsored preferences,2015,21720
+new arrival,Family-sponsored preferences > Third: Married sons/daughters of U.S. citizens and their spouses and children,Third: Married sons/daughters of U.S. citizens and their spouses and children,subclass,Family-sponsored preferences,2016,25280
+new arrival,Family-sponsored preferences > Third: Married sons/daughters of U.S. citizens and their spouses and children,Third: Married sons/daughters of U.S. citizens and their spouses and children,subclass,Family-sponsored preferences,2017,21130
+new arrival,Family-sponsored preferences > Third: Married sons/daughters of U.S. citizens and their spouses and children,Third: Married sons/daughters of U.S. citizens and their spouses and children,subclass,Family-sponsored preferences,2018,17970
+new arrival,Family-sponsored preferences > Third: Married sons/daughters of U.S. citizens and their spouses and children,Third: Married sons/daughters of U.S. citizens and their spouses and children,subclass,Family-sponsored preferences,2019,22850
+new arrival,Family-sponsored preferences > Third: Married sons/daughters of U.S. citizens and their spouses and children,Third: Married sons/daughters of U.S. citizens and their spouses and children,subclass,Family-sponsored preferences,2020,12470
+new arrival,Family-sponsored preferences > Third: Married sons/daughters of U.S. citizens and their spouses and children,Third: Married sons/daughters of U.S. citizens and their spouses and children,subclass,Family-sponsored preferences,2021,4780
+new arrival,Family-sponsored preferences > Third: Married sons/daughters of U.S. citizens and their spouses and children,Third: Married sons/daughters of U.S. citizens and their spouses and children,subclass,Family-sponsored preferences,2022,15740
+new arrival,Family-sponsored preferences > Third: Married sons/daughters of U.S. citizens and their spouses and children,Third: Married sons/daughters of U.S. citizens and their spouses and children,subclass,Family-sponsored preferences,2023,17340
+new arrival,Family-sponsored preferences > Third: Married sons/daughters of U.S. citizens and their spouses and children,Third: Married sons/daughters of U.S. citizens and their spouses and children,subclass,Family-sponsored preferences,2024,19980
+new arrival,Family-sponsored preferences > Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,subclass,Family-sponsored preferences,2015,55280
+new arrival,Family-sponsored preferences > Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,subclass,Family-sponsored preferences,2016,62920
+new arrival,Family-sponsored preferences > Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,subclass,Family-sponsored preferences,2017,65570
+new arrival,Family-sponsored preferences > Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,subclass,Family-sponsored preferences,2018,55270
+new arrival,Family-sponsored preferences > Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,subclass,Family-sponsored preferences,2019,56020
+new arrival,Family-sponsored preferences > Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,subclass,Family-sponsored preferences,2020,41800
+new arrival,Family-sponsored preferences > Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,subclass,Family-sponsored preferences,2021,10710
+new arrival,Family-sponsored preferences > Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,subclass,Family-sponsored preferences,2022,39400
+new arrival,Family-sponsored preferences > Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,subclass,Family-sponsored preferences,2023,42720
+new arrival,Family-sponsored preferences > Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,Fourth: Brothers/sisters of U.S. citizens (at least 21 years of age) and their spouses and children,subclass,Family-sponsored preferences,2024,54130
+new arrival,Employment-based preferences,Employment-based preferences,class,,2015,21900
+new arrival,Employment-based preferences,Employment-based preferences,class,,2016,23870
+new arrival,Employment-based preferences,Employment-based preferences,class,,2017,24330
+new arrival,Employment-based preferences,Employment-based preferences,class,,2018,27220
+new arrival,Employment-based preferences,Employment-based preferences,class,,2019,28440
+new arrival,Employment-based preferences,Employment-based preferences,class,,2020,15220
+new arrival,Employment-based preferences,Employment-based preferences,class,,2021,16280
+new arrival,Employment-based preferences,Employment-based preferences,class,,2022,48910
+new arrival,Employment-based preferences,Employment-based preferences,class,,2023,49890
+new arrival,Employment-based preferences,Employment-based preferences,class,,2024,52710
+new arrival,Employment-based preferences > First: Priority workers,First: Priority workers,subclass,Employment-based preferences,2015,1750
+new arrival,Employment-based preferences > First: Priority workers,First: Priority workers,subclass,Employment-based preferences,2016,2370
+new arrival,Employment-based preferences > First: Priority workers,First: Priority workers,subclass,Employment-based preferences,2017,2530
+new arrival,Employment-based preferences > First: Priority workers,First: Priority workers,subclass,Employment-based preferences,2018,3960
+new arrival,Employment-based preferences > First: Priority workers,First: Priority workers,subclass,Employment-based preferences,2019,2150
+new arrival,Employment-based preferences > First: Priority workers,First: Priority workers,subclass,Employment-based preferences,2020,1280
+new arrival,Employment-based preferences > First: Priority workers,First: Priority workers,subclass,Employment-based preferences,2021,790
+new arrival,Employment-based preferences > First: Priority workers,First: Priority workers,subclass,Employment-based preferences,2022,6090
+new arrival,Employment-based preferences > First: Priority workers,First: Priority workers,subclass,Employment-based preferences,2023,4960
+new arrival,Employment-based preferences > First: Priority workers,First: Priority workers,subclass,Employment-based preferences,2024,5090
+new arrival,Employment-based preferences > Second: Professionals with advanced degrees or persons of exceptional ability,Second: Professionals with advanced degrees or persons of exceptional ability,subclass,Employment-based preferences,2015,1780
+new arrival,Employment-based preferences > Second: Professionals with advanced degrees or persons of exceptional ability,Second: Professionals with advanced degrees or persons of exceptional ability,subclass,Employment-based preferences,2016,2290
+new arrival,Employment-based preferences > Second: Professionals with advanced degrees or persons of exceptional ability,Second: Professionals with advanced degrees or persons of exceptional ability,subclass,Employment-based preferences,2017,3070
+new arrival,Employment-based preferences > Second: Professionals with advanced degrees or persons of exceptional ability,Second: Professionals with advanced degrees or persons of exceptional ability,subclass,Employment-based preferences,2018,3090
+new arrival,Employment-based preferences > Second: Professionals with advanced degrees or persons of exceptional ability,Second: Professionals with advanced degrees or persons of exceptional ability,subclass,Employment-based preferences,2019,3360
+new arrival,Employment-based preferences > Second: Professionals with advanced degrees or persons of exceptional ability,Second: Professionals with advanced degrees or persons of exceptional ability,subclass,Employment-based preferences,2020,2400
+new arrival,Employment-based preferences > Second: Professionals with advanced degrees or persons of exceptional ability,Second: Professionals with advanced degrees or persons of exceptional ability,subclass,Employment-based preferences,2021,970
+new arrival,Employment-based preferences > Second: Professionals with advanced degrees or persons of exceptional ability,Second: Professionals with advanced degrees or persons of exceptional ability,subclass,Employment-based preferences,2022,5210
+new arrival,Employment-based preferences > Second: Professionals with advanced degrees or persons of exceptional ability,Second: Professionals with advanced degrees or persons of exceptional ability,subclass,Employment-based preferences,2023,5700
+new arrival,Employment-based preferences > Second: Professionals with advanced degrees or persons of exceptional ability,Second: Professionals with advanced degrees or persons of exceptional ability,subclass,Employment-based preferences,2024,10330
+new arrival,"Employment-based preferences > Third: Skilled workers, professionals, and unskilled workers","Third: Skilled workers, professionals, and unskilled workers",subclass,Employment-based preferences,2015,7550
+new arrival,"Employment-based preferences > Third: Skilled workers, professionals, and unskilled workers","Third: Skilled workers, professionals, and unskilled workers",subclass,Employment-based preferences,2016,9010
+new arrival,"Employment-based preferences > Third: Skilled workers, professionals, and unskilled workers","Third: Skilled workers, professionals, and unskilled workers",subclass,Employment-based preferences,2017,8650
+new arrival,"Employment-based preferences > Third: Skilled workers, professionals, and unskilled workers","Third: Skilled workers, professionals, and unskilled workers",subclass,Employment-based preferences,2018,10480
+new arrival,"Employment-based preferences > Third: Skilled workers, professionals, and unskilled workers","Third: Skilled workers, professionals, and unskilled workers",subclass,Employment-based preferences,2019,13450
+new arrival,"Employment-based preferences > Third: Skilled workers, professionals, and unskilled workers","Third: Skilled workers, professionals, and unskilled workers",subclass,Employment-based preferences,2020,7400
+new arrival,"Employment-based preferences > Third: Skilled workers, professionals, and unskilled workers","Third: Skilled workers, professionals, and unskilled workers",subclass,Employment-based preferences,2021,10700
+new arrival,"Employment-based preferences > Third: Skilled workers, professionals, and unskilled workers","Third: Skilled workers, professionals, and unskilled workers",subclass,Employment-based preferences,2022,30100
+new arrival,"Employment-based preferences > Third: Skilled workers, professionals, and unskilled workers","Third: Skilled workers, professionals, and unskilled workers",subclass,Employment-based preferences,2023,27170
+new arrival,"Employment-based preferences > Third: Skilled workers, professionals, and unskilled workers","Third: Skilled workers, professionals, and unskilled workers",subclass,Employment-based preferences,2024,23450
+new arrival,Employment-based preferences > Fourth: Certain special immigrants,Fourth: Certain special immigrants,subclass,Employment-based preferences,2015,1620
+new arrival,Employment-based preferences > Fourth: Certain special immigrants,Fourth: Certain special immigrants,subclass,Employment-based preferences,2016,1740
+new arrival,Employment-based preferences > Fourth: Certain special immigrants,Fourth: Certain special immigrants,subclass,Employment-based preferences,2017,1840
+new arrival,Employment-based preferences > Fourth: Certain special immigrants,Fourth: Certain special immigrants,subclass,Employment-based preferences,2018,1780
+new arrival,Employment-based preferences > Fourth: Certain special immigrants,Fourth: Certain special immigrants,subclass,Employment-based preferences,2019,2010
+new arrival,Employment-based preferences > Fourth: Certain special immigrants,Fourth: Certain special immigrants,subclass,Employment-based preferences,2020,1360
+new arrival,Employment-based preferences > Fourth: Certain special immigrants,Fourth: Certain special immigrants,subclass,Employment-based preferences,2021,2140
+new arrival,Employment-based preferences > Fourth: Certain special immigrants,Fourth: Certain special immigrants,subclass,Employment-based preferences,2022,3630
+new arrival,Employment-based preferences > Fourth: Certain special immigrants,Fourth: Certain special immigrants,subclass,Employment-based preferences,2023,1620
+new arrival,Employment-based preferences > Fourth: Certain special immigrants,Fourth: Certain special immigrants,subclass,Employment-based preferences,2024,2530
+new arrival,Employment-based preferences > Fifth: Employment creation (investors),Fifth: Employment creation (investors),subclass,Employment-based preferences,2015,9200
+new arrival,Employment-based preferences > Fifth: Employment creation (investors),Fifth: Employment creation (investors),subclass,Employment-based preferences,2016,8470
+new arrival,Employment-based preferences > Fifth: Employment creation (investors),Fifth: Employment creation (investors),subclass,Employment-based preferences,2017,8250
+new arrival,Employment-based preferences > Fifth: Employment creation (investors),Fifth: Employment creation (investors),subclass,Employment-based preferences,2018,7920
+new arrival,Employment-based preferences > Fifth: Employment creation (investors),Fifth: Employment creation (investors),subclass,Employment-based preferences,2019,7470
+new arrival,Employment-based preferences > Fifth: Employment creation (investors),Fifth: Employment creation (investors),subclass,Employment-based preferences,2020,2770
+new arrival,Employment-based preferences > Fifth: Employment creation (investors),Fifth: Employment creation (investors),subclass,Employment-based preferences,2021,1680
+new arrival,Employment-based preferences > Fifth: Employment creation (investors),Fifth: Employment creation (investors),subclass,Employment-based preferences,2022,3890
+new arrival,Employment-based preferences > Fifth: Employment creation (investors),Fifth: Employment creation (investors),subclass,Employment-based preferences,2023,10440
+new arrival,Employment-based preferences > Fifth: Employment creation (investors),Fifth: Employment creation (investors),subclass,Employment-based preferences,2024,11320
+new arrival,Diversity,Diversity,class,,2015,46640
+new arrival,Diversity,Diversity,class,,2016,48790
+new arrival,Diversity,Diversity,class,,2017,50640
+new arrival,Diversity,Diversity,class,,2018,44210
+new arrival,Diversity,Diversity,class,,2019,42440
+new arrival,Diversity,Diversity,class,,2020,24160
+new arrival,Diversity,Diversity,class,,2021,13560
+new arrival,Diversity,Diversity,class,,2022,41670
+new arrival,Diversity,Diversity,class,,2023,66430
+new arrival,Diversity,Diversity,class,,2024,48650
+new arrival,Refugees,Refugees,class,,2015,0
+new arrival,Refugees,Refugees,class,,2016,0
+new arrival,Refugees,Refugees,class,,2017,0
+new arrival,Refugees,Refugees,class,,2018,0
+new arrival,Refugees,Refugees,class,,2019,0
+new arrival,Refugees,Refugees,class,,2020,0
+new arrival,Refugees,Refugees,class,,2021,0
+new arrival,Refugees,Refugees,class,,2022,0
+new arrival,Refugees,Refugees,class,,2023,0
+new arrival,Refugees,Refugees,class,,2024,0
+new arrival,Asylees,Asylees,class,,2015,0
+new arrival,Asylees,Asylees,class,,2016,0
+new arrival,Asylees,Asylees,class,,2017,0
+new arrival,Asylees,Asylees,class,,2018,0
+new arrival,Asylees,Asylees,class,,2019,0
+new arrival,Asylees,Asylees,class,,2020,0
+new arrival,Asylees,Asylees,class,,2021,0
+new arrival,Asylees,Asylees,class,,2022,0
+new arrival,Asylees,Asylees,class,,2023,0
+new arrival,Asylees,Asylees,class,,2024,0
+new arrival,Parolees,Parolees,class,,2015,0
+new arrival,Parolees,Parolees,class,,2016,0
+new arrival,Parolees,Parolees,class,,2017,0
+new arrival,Parolees,Parolees,class,,2018,0
+new arrival,Parolees,Parolees,class,,2019,0
+new arrival,Parolees,Parolees,class,,2020,0
+new arrival,Parolees,Parolees,class,,2021,0
+new arrival,Parolees,Parolees,class,,2022,0
+new arrival,Parolees,Parolees,class,,2023,0
+new arrival,Parolees,Parolees,class,,2024,0
+new arrival,Children born abroad to noncitizen residents,Children born abroad to noncitizen residents,class,,2015,400
+new arrival,Children born abroad to noncitizen residents,Children born abroad to noncitizen residents,class,,2016,90
+new arrival,Children born abroad to noncitizen residents,Children born abroad to noncitizen residents,class,,2017,80
+new arrival,Children born abroad to noncitizen residents,Children born abroad to noncitizen residents,class,,2018,70
+new arrival,Children born abroad to noncitizen residents,Children born abroad to noncitizen residents,class,,2019,60
+new arrival,Children born abroad to noncitizen residents,Children born abroad to noncitizen residents,class,,2020,30
+new arrival,Children born abroad to noncitizen residents,Children born abroad to noncitizen residents,class,,2021,80
+new arrival,Children born abroad to noncitizen residents,Children born abroad to noncitizen residents,class,,2022,90
+new arrival,Children born abroad to noncitizen residents,Children born abroad to noncitizen residents,class,,2023,610
+new arrival,Children born abroad to noncitizen residents,Children born abroad to noncitizen residents,class,,2024,710
+new arrival,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,class,,2015,7020
+new arrival,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,class,,2016,12140
+new arrival,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,class,,2017,19140
+new arrival,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,class,,2018,10270
+new arrival,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,class,,2019,8060
+new arrival,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,class,,2020,9730
+new arrival,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,class,,2021,8270
+new arrival,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,class,,2022,10440
+new arrival,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,class,,2023,17900
+new arrival,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,Certain Iraqis and Afghans employed by U.S. Government and their spouses and children,class,,2024,31500
+new arrival,Cancellation of removal,Cancellation of removal,class,,2015,0
+new arrival,Cancellation of removal,Cancellation of removal,class,,2016,0
+new arrival,Cancellation of removal,Cancellation of removal,class,,2017,0
+new arrival,Cancellation of removal,Cancellation of removal,class,,2018,0
+new arrival,Cancellation of removal,Cancellation of removal,class,,2019,0
+new arrival,Cancellation of removal,Cancellation of removal,class,,2020,0
+new arrival,Cancellation of removal,Cancellation of removal,class,,2021,0
+new arrival,Cancellation of removal,Cancellation of removal,class,,2022,0
+new arrival,Cancellation of removal,Cancellation of removal,class,,2023,0
+new arrival,Cancellation of removal,Cancellation of removal,class,,2024,0
+new arrival,Victims of human trafficking,Victims of human trafficking,class,,2015,0
+new arrival,Victims of human trafficking,Victims of human trafficking,class,,2016,0
+new arrival,Victims of human trafficking,Victims of human trafficking,class,,2017,0
+new arrival,Victims of human trafficking,Victims of human trafficking,class,,2018,0
+new arrival,Victims of human trafficking,Victims of human trafficking,class,,2019,0
+new arrival,Victims of human trafficking,Victims of human trafficking,class,,2020,0
+new arrival,Victims of human trafficking,Victims of human trafficking,class,,2021,0
+new arrival,Victims of human trafficking,Victims of human trafficking,class,,2022,0
+new arrival,Victims of human trafficking,Victims of human trafficking,class,,2023,0
+new arrival,Victims of human trafficking,Victims of human trafficking,class,,2024,0
+new arrival,Victims of crimes and their immediate relatives,Victims of crimes and their immediate relatives,class,,2015,30
+new arrival,Victims of crimes and their immediate relatives,Victims of crimes and their immediate relatives,class,,2016,40
+new arrival,Victims of crimes and their immediate relatives,Victims of crimes and their immediate relatives,class,,2017,70
+new arrival,Victims of crimes and their immediate relatives,Victims of crimes and their immediate relatives,class,,2018,100
+new arrival,Victims of crimes and their immediate relatives,Victims of crimes and their immediate relatives,class,,2019,120
+new arrival,Victims of crimes and their immediate relatives,Victims of crimes and their immediate relatives,class,,2020,50
+new arrival,Victims of crimes and their immediate relatives,Victims of crimes and their immediate relatives,class,,2021,40
+new arrival,Victims of crimes and their immediate relatives,Victims of crimes and their immediate relatives,class,,2022,80
+new arrival,Victims of crimes and their immediate relatives,Victims of crimes and their immediate relatives,class,,2023,100
+new arrival,Victims of crimes and their immediate relatives,Victims of crimes and their immediate relatives,class,,2024,70
+new arrival,Other,Other,class,,2015,520
+new arrival,Other,Other,class,,2016,360
+new arrival,Other,Other,class,,2017,550
+new arrival,Other,Other,class,,2018,470
+new arrival,Other,Other,class,,2019,350
+new arrival,Other,Other,class,,2020,290
+new arrival,Other,Other,class,,2021,230
+new arrival,Other,Other,class,,2022,340
+new arrival,Other,Other,class,,2023,680
+new arrival,Other,Other,class,,2024,650

@@ -1,0 +1,2141 @@
+area,area_type,year,persons
+Total,total,2015,1051030
+Total,total,2016,1183510
+Total,total,2017,1127170
+Total,total,2018,1096610
+Total,total,2019,1031770
+Total,total,2020,707360
+Total,total,2021,740000
+Total,total,2022,1018350
+Total,total,2023,1172910
+Total,total,2024,1364090
+Africa,region,2015,101420
+Africa,region,2016,113430
+Africa,region,2017,118820
+Africa,region,2018,115740
+Africa,region,2019,111190
+Africa,region,2020,76650
+Africa,region,2021,66210
+Africa,region,2022,89570
+Africa,region,2023,105520
+Africa,region,2024,121360
+Asia,region,2015,419300
+Asia,region,2016,462300
+Asia,region,2017,424740
+Asia,region,2018,397190
+Asia,region,2019,364760
+Asia,region,2020,272600
+Asia,region,2021,295310
+Asia,region,2022,414950
+Asia,region,2023,418930
+Asia,region,2024,452100
+Europe,region,2015,85800
+Europe,region,2016,93570
+Europe,region,2017,84340
+Europe,region,2018,80020
+Europe,region,2019,87600
+Europe,region,2020,68990
+Europe,region,2021,61520
+Europe,region,2022,75610
+Europe,region,2023,80280
+Europe,region,2024,73660
+North America,region,2015,366130
+North America,region,2016,427290
+North America,region,2017,413650
+North America,region,2018,418990
+North America,region,2019,370860
+North America,region,2020,222270
+North America,region,2021,240440
+North America,region,2022,332670
+North America,region,2023,450310
+North America,region,2024,588780
+Oceania,region,2015,5400
+Oceania,region,2016,5590
+Oceania,region,2017,5070
+Oceania,region,2018,4650
+Oceania,region,2019,5360
+Oceania,region,2020,4000
+Oceania,region,2021,4150
+Oceania,region,2022,5130
+Oceania,region,2023,5000
+Oceania,region,2024,5030
+South America,region,2015,72310
+South America,region,2016,79610
+South America,region,2017,79080
+South America,region,2018,78870
+South America,region,2019,90850
+South America,region,2020,62220
+South America,region,2021,71370
+South America,region,2022,99030
+South America,region,2023,112130
+South America,region,2024,120730
+Unknown,other,2015,680
+Unknown,other,2016,1720
+Unknown,other,2017,1470
+Unknown,other,2018,1150
+Unknown,other,2019,1140
+Unknown,other,2020,630
+Unknown,other,2021,1010
+Unknown,other,2022,1390
+Unknown,other,2023,730
+Unknown,other,2024,2430
+Afghanistan,country,2015,8330
+Afghanistan,country,2016,12510
+Afghanistan,country,2017,19540
+Afghanistan,country,2018,12940
+Afghanistan,country,2019,10140
+Afghanistan,country,2020,11410
+Afghanistan,country,2021,9490
+Afghanistan,country,2022,14190
+Afghanistan,country,2023,30300
+Afghanistan,country,2024,50310
+Albania,country,2015,4650
+Albania,country,2016,5770
+Albania,country,2017,5720
+Albania,country,2018,5050
+Albania,country,2019,5370
+Albania,country,2020,3510
+Albania,country,2021,2610
+Albania,country,2022,5950
+Albania,country,2023,5160
+Albania,country,2024,5080
+Algeria,country,2015,1780
+Algeria,country,2016,2180
+Algeria,country,2017,2140
+Algeria,country,2018,2120
+Algeria,country,2019,2300
+Algeria,country,2020,1580
+Algeria,country,2021,1900
+Algeria,country,2022,3130
+Algeria,country,2023,5150
+Algeria,country,2024,3900
+Angola,country,2015,150
+Angola,country,2016,200
+Angola,country,2017,210
+Angola,country,2018,180
+Angola,country,2019,230
+Angola,country,2020,180
+Angola,country,2021,210
+Angola,country,2022,450
+Angola,country,2023,570
+Angola,country,2024,510
+Anguilla,country,2015,20
+Anguilla,country,2016,20
+Anguilla,country,2017,20
+Anguilla,country,2018,20
+Anguilla,country,2019,10
+Anguilla,country,2020,10
+Anguilla,country,2021,10
+Anguilla,country,2022,20
+Anguilla,country,2023,20
+Anguilla,country,2024,20
+Antigua and Barbuda,country,2015,290
+Antigua and Barbuda,country,2016,320
+Antigua and Barbuda,country,2017,320
+Antigua and Barbuda,country,2018,330
+Antigua and Barbuda,country,2019,320
+Antigua and Barbuda,country,2020,190
+Antigua and Barbuda,country,2021,200
+Antigua and Barbuda,country,2022,280
+Antigua and Barbuda,country,2023,250
+Antigua and Barbuda,country,2024,270
+Argentina,country,2015,3730
+Argentina,country,2016,4090
+Argentina,country,2017,3480
+Argentina,country,2018,3080
+Argentina,country,2019,3930
+Argentina,country,2020,2970
+Argentina,country,2021,3250
+Argentina,country,2022,4130
+Argentina,country,2023,5050
+Argentina,country,2024,5710
+Armenia,country,2015,2960
+Armenia,country,2016,3540
+Armenia,country,2017,3440
+Armenia,country,2018,3220
+Armenia,country,2019,3100
+Armenia,country,2020,2150
+Armenia,country,2021,1830
+Armenia,country,2022,3040
+Armenia,country,2023,4720
+Armenia,country,2024,4540
+Aruba,country,2015,40
+Aruba,country,2016,20
+Aruba,country,2017,50
+Aruba,country,2018,50
+Aruba,country,2019,50
+Aruba,country,2020,20
+Aruba,country,2021,30
+Aruba,country,2022,50
+Aruba,country,2023,40
+Aruba,country,2024,50
+Australia,country,2015,3030
+Australia,country,2016,3240
+Australia,country,2017,2910
+Australia,country,2018,2690
+Australia,country,2019,3210
+Australia,country,2020,2520
+Australia,country,2021,2680
+Australia,country,2022,2860
+Australia,country,2023,2790
+Australia,country,2024,2520
+Austria,country,2015,470
+Austria,country,2016,430
+Austria,country,2017,390
+Austria,country,2018,400
+Austria,country,2019,440
+Austria,country,2020,310
+Austria,country,2021,360
+Austria,country,2022,340
+Austria,country,2023,380
+Austria,country,2024,390
+Azerbaijan,country,2015,680
+Azerbaijan,country,2016,780
+Azerbaijan,country,2017,880
+Azerbaijan,country,2018,1020
+Azerbaijan,country,2019,1170
+Azerbaijan,country,2020,810
+Azerbaijan,country,2021,550
+Azerbaijan,country,2022,1130
+Azerbaijan,country,2023,1370
+Azerbaijan,country,2024,1340
+Bahamas,country,2015,730
+Bahamas,country,2016,660
+Bahamas,country,2017,730
+Bahamas,country,2018,760
+Bahamas,country,2019,920
+Bahamas,country,2020,610
+Bahamas,country,2021,1000
+Bahamas,country,2022,770
+Bahamas,country,2023,870
+Bahamas,country,2024,950
+Bahrain,country,2015,150
+Bahrain,country,2016,140
+Bahrain,country,2017,130
+Bahrain,country,2018,140
+Bahrain,country,2019,180
+Bahrain,country,2020,130
+Bahrain,country,2021,150
+Bahrain,country,2022,160
+Bahrain,country,2023,200
+Bahrain,country,2024,160
+Bangladesh,country,2015,13570
+Bangladesh,country,2016,18720
+Bangladesh,country,2017,14690
+Bangladesh,country,2018,15720
+Bangladesh,country,2019,15180
+Bangladesh,country,2020,9270
+Bangladesh,country,2021,6410
+Bangladesh,country,2022,10860
+Bangladesh,country,2023,18910
+Bangladesh,country,2024,16600
+Barbados,country,2015,380
+Barbados,country,2016,370
+Barbados,country,2017,370
+Barbados,country,2018,320
+Barbados,country,2019,340
+Barbados,country,2020,230
+Barbados,country,2021,270
+Barbados,country,2022,310
+Barbados,country,2023,300
+Barbados,country,2024,280
+Belarus,country,2015,1990
+Belarus,country,2016,2130
+Belarus,country,2017,1920
+Belarus,country,2018,1950
+Belarus,country,2019,2260
+Belarus,country,2020,1720
+Belarus,country,2021,1440
+Belarus,country,2022,2170
+Belarus,country,2023,2600
+Belarus,country,2024,2420
+Belgium,country,2015,660
+Belgium,country,2016,690
+Belgium,country,2017,630
+Belgium,country,2018,540
+Belgium,country,2019,710
+Belgium,country,2020,630
+Belgium,country,2021,600
+Belgium,country,2022,550
+Belgium,country,2023,670
+Belgium,country,2024,540
+Belize,country,2015,770
+Belize,country,2016,850
+Belize,country,2017,750
+Belize,country,2018,630
+Belize,country,2019,810
+Belize,country,2020,480
+Belize,country,2021,670
+Belize,country,2022,590
+Belize,country,2023,700
+Belize,country,2024,840
+Benin,country,2015,470
+Benin,country,2016,580
+Benin,country,2017,650
+Benin,country,2018,570
+Benin,country,2019,620
+Benin,country,2020,450
+Benin,country,2021,470
+Benin,country,2022,720
+Benin,country,2023,710
+Benin,country,2024,940
+Bermuda,country,2015,110
+Bermuda,country,2016,100
+Bermuda,country,2017,70
+Bermuda,country,2018,70
+Bermuda,country,2019,80
+Bermuda,country,2020,70
+Bermuda,country,2021,70
+Bermuda,country,2022,70
+Bermuda,country,2023,80
+Bermuda,country,2024,80
+Bhutan,country,2015,6330
+Bhutan,country,2016,4220
+Bhutan,country,2017,2940
+Bhutan,country,2018,2350
+Bhutan,country,2019,1440
+Bhutan,country,2020,1090
+Bhutan,country,2021,140
+Bhutan,country,2022,210
+Bhutan,country,2023,210
+Bhutan,country,2024,180
+Bolivia,country,2015,1630
+Bolivia,country,2016,1600
+Bolivia,country,2017,1510
+Bolivia,country,2018,1520
+Bolivia,country,2019,1530
+Bolivia,country,2020,980
+Bolivia,country,2021,1120
+Bolivia,country,2022,1620
+Bolivia,country,2023,1580
+Bolivia,country,2024,2070
+Bosnia and Herzegovina,country,2015,860
+Bosnia and Herzegovina,country,2016,970
+Bosnia and Herzegovina,country,2017,850
+Bosnia and Herzegovina,country,2018,680
+Bosnia and Herzegovina,country,2019,640
+Bosnia and Herzegovina,country,2020,480
+Bosnia and Herzegovina,country,2021,480
+Bosnia and Herzegovina,country,2022,510
+Bosnia and Herzegovina,country,2023,460
+Bosnia and Herzegovina,country,2024,470
+Botswana,country,2015,60
+Botswana,country,2016,80
+Botswana,country,2017,110
+Botswana,country,2018,70
+Botswana,country,2019,60
+Botswana,country,2020,40
+Botswana,country,2021,60
+Botswana,country,2022,60
+Botswana,country,2023,50
+Botswana,country,2024,80
+Brazil,country,2015,11420
+Brazil,country,2016,13810
+Brazil,country,2017,14990
+Brazil,country,2018,15390
+Brazil,country,2019,19830
+Brazil,country,2020,16750
+Brazil,country,2021,18350
+Brazil,country,2022,24170
+Brazil,country,2023,28880
+Brazil,country,2024,28490
+Brunei,country,2015,20
+Brunei,country,2016,30
+Brunei,country,2017,20
+Brunei,country,2018,30
+Brunei,country,2019,20
+Brunei,country,2020,10
+Brunei,country,2021,20
+Brunei,country,2022,20
+Brunei,country,2023,30
+Brunei,country,2024,30
+Bulgaria,country,2015,2690
+Bulgaria,country,2016,2670
+Bulgaria,country,2017,2180
+Bulgaria,country,2018,1800
+Bulgaria,country,2019,1760
+Bulgaria,country,2020,1120
+Bulgaria,country,2021,1000
+Bulgaria,country,2022,1150
+Bulgaria,country,2023,960
+Bulgaria,country,2024,970
+Burkina Faso,country,2015,580
+Burkina Faso,country,2016,640
+Burkina Faso,country,2017,540
+Burkina Faso,country,2018,530
+Burkina Faso,country,2019,650
+Burkina Faso,country,2020,470
+Burkina Faso,country,2021,550
+Burkina Faso,country,2022,810
+Burkina Faso,country,2023,810
+Burkina Faso,country,2024,720
+Burma,country,2015,12810
+Burma,country,2016,13070
+Burma,country,2017,12900
+Burma,country,2018,8180
+Burma,country,2019,5020
+Burma,country,2020,4000
+Burma,country,2021,2140
+Burma,country,2022,2880
+Burma,country,2023,3970
+Burma,country,2024,3440
+Burundi,country,2015,350
+Burundi,country,2016,420
+Burundi,country,2017,1090
+Burundi,country,2018,760
+Burundi,country,2019,780
+Burundi,country,2020,1100
+Burundi,country,2021,730
+Burundi,country,2022,790
+Burundi,country,2023,840
+Burundi,country,2024,970
+Cabo Verde,country,2015,1250
+Cabo Verde,country,2016,2240
+Cabo Verde,country,2017,2620
+Cabo Verde,country,2018,1930
+Cabo Verde,country,2019,1850
+Cabo Verde,country,2020,1000
+Cabo Verde,country,2021,940
+Cabo Verde,country,2022,1120
+Cabo Verde,country,2023,1860
+Cabo Verde,country,2024,2350
+Cambodia,country,2015,1870
+Cambodia,country,2016,3170
+Cambodia,country,2017,4060
+Cambodia,country,2018,3190
+Cambodia,country,2019,2750
+Cambodia,country,2020,1590
+Cambodia,country,2021,1760
+Cambodia,country,2022,3400
+Cambodia,country,2023,2470
+Cambodia,country,2024,2930
+Cameroon,country,2015,4370
+Cameroon,country,2016,4900
+Cameroon,country,2017,4670
+Cameroon,country,2018,4240
+Cameroon,country,2019,4370
+Cameroon,country,2020,2840
+Cameroon,country,2021,3580
+Cameroon,country,2022,5880
+Cameroon,country,2023,6010
+Cameroon,country,2024,5990
+Canada,country,2015,12670
+Canada,country,2016,12790
+Canada,country,2017,11480
+Canada,country,2018,9900
+Canada,country,2019,11390
+Canada,country,2020,9530
+Canada,country,2021,9980
+Canada,country,2022,11320
+Canada,country,2023,11870
+Canada,country,2024,11620
+Cayman Islands,country,2015,50
+Cayman Islands,country,2016,60
+Cayman Islands,country,2017,70
+Cayman Islands,country,2018,50
+Cayman Islands,country,2019,50
+Cayman Islands,country,2020,50
+Cayman Islands,country,2021,60
+Cayman Islands,country,2022,40
+Cayman Islands,country,2023,50
+Cayman Islands,country,2024,70
+Central African Republic,country,2015,230
+Central African Republic,country,2016,200
+Central African Republic,country,2017,180
+Central African Republic,country,2018,300
+Central African Republic,country,2019,230
+Central African Republic,country,2020,150
+Central African Republic,country,2021,150
+Central African Republic,country,2022,140
+Central African Republic,country,2023,110
+Central African Republic,country,2024,140
+Chad,country,2015,180
+Chad,country,2016,140
+Chad,country,2017,210
+Chad,country,2018,250
+Chad,country,2019,220
+Chad,country,2020,110
+Chad,country,2021,100
+Chad,country,2022,170
+Chad,country,2023,270
+Chad,country,2024,230
+Chile,country,2015,1600
+Chile,country,2016,1700
+Chile,country,2017,1630
+Chile,country,2018,1520
+Chile,country,2019,1760
+Chile,country,2020,1520
+Chile,country,2021,1630
+Chile,country,2022,1750
+Chile,country,2023,2200
+Chile,country,2024,2540
+"China, People's Republic",country,2015,74560
+"China, People's Republic",country,2016,81770
+"China, People's Republic",country,2017,71570
+"China, People's Republic",country,2018,65210
+"China, People's Republic",country,2019,62250
+"China, People's Republic",country,2020,41480
+"China, People's Republic",country,2021,49850
+"China, People's Republic",country,2022,67950
+"China, People's Republic",country,2023,59260
+"China, People's Republic",country,2024,71470
+Colombia,country,2015,17320
+Colombia,country,2016,18610
+Colombia,country,2017,17960
+Colombia,country,2018,17550
+Colombia,country,2019,19840
+Colombia,country,2020,11990
+Colombia,country,2021,15290
+Colombia,country,2022,21720
+Colombia,country,2023,24810
+Colombia,country,2024,30140
+Comoros,country,2015,10
+Comoros,country,2016,0
+Comoros,country,2017,0
+Comoros,country,2018,10
+Comoros,country,2019,10
+Comoros,country,2020,0
+Comoros,country,2021,0
+Comoros,country,2022,0
+Comoros,country,2023,10
+Comoros,country,2024,10
+"Congo, Democratic Republic",country,2015,5350
+"Congo, Democratic Republic",country,2016,6790
+"Congo, Democratic Republic",country,2017,8710
+"Congo, Democratic Republic",country,2018,9940
+"Congo, Democratic Republic",country,2019,9000
+"Congo, Democratic Republic",country,2020,7520
+"Congo, Democratic Republic",country,2021,3910
+"Congo, Democratic Republic",country,2022,4690
+"Congo, Democratic Republic",country,2023,4880
+"Congo, Democratic Republic",country,2024,5040
+"Congo, Republic",country,2015,500
+"Congo, Republic",country,2016,630
+"Congo, Republic",country,2017,630
+"Congo, Republic",country,2018,580
+"Congo, Republic",country,2019,480
+"Congo, Republic",country,2020,310
+"Congo, Republic",country,2021,220
+"Congo, Republic",country,2022,530
+"Congo, Republic",country,2023,470
+"Congo, Republic",country,2024,440
+Costa Rica,country,2015,2030
+Costa Rica,country,2016,2220
+Costa Rica,country,2017,2180
+Costa Rica,country,2018,2170
+Costa Rica,country,2019,2350
+Costa Rica,country,2020,1660
+Costa Rica,country,2021,1990
+Costa Rica,country,2022,2170
+Costa Rica,country,2023,2490
+Costa Rica,country,2024,2740
+Cote d'Ivoire,country,2015,1500
+Cote d'Ivoire,country,2016,1620
+Cote d'Ivoire,country,2017,1810
+Cote d'Ivoire,country,2018,1380
+Cote d'Ivoire,country,2019,1590
+Cote d'Ivoire,country,2020,1050
+Cote d'Ivoire,country,2021,1210
+Cote d'Ivoire,country,2022,1560
+Cote d'Ivoire,country,2023,1700
+Cote d'Ivoire,country,2024,1360
+Croatia,country,2015,350
+Croatia,country,2016,390
+Croatia,country,2017,380
+Croatia,country,2018,290
+Croatia,country,2019,360
+Croatia,country,2020,240
+Croatia,country,2021,290
+Croatia,country,2022,260
+Croatia,country,2023,250
+Croatia,country,2024,240
+Cuba,country,2015,54400
+Cuba,country,2016,66520
+Cuba,country,2017,65030
+Cuba,country,2018,76490
+Cuba,country,2019,41640
+Cuba,country,2020,16370
+Cuba,country,2021,23080
+Cuba,country,2022,36640
+Cuba,country,2023,81600
+Cuba,country,2024,184040
+Curacao,country,2015,20
+Curacao,country,2016,40
+Curacao,country,2017,30
+Curacao,country,2018,60
+Curacao,country,2019,50
+Curacao,country,2020,30
+Curacao,country,2021,30
+Curacao,country,2022,40
+Curacao,country,2023,40
+Curacao,country,2024,50
+Cyprus,country,2015,110
+Cyprus,country,2016,130
+Cyprus,country,2017,120
+Cyprus,country,2018,120
+Cyprus,country,2019,110
+Cyprus,country,2020,110
+Cyprus,country,2021,100
+Cyprus,country,2022,90
+Cyprus,country,2023,110
+Cyprus,country,2024,100
+Czechia,country,2015,640
+Czechia,country,2016,650
+Czechia,country,2017,580
+Czechia,country,2018,530
+Czechia,country,2019,710
+Czechia,country,2020,450
+Czechia,country,2021,500
+Czechia,country,2022,470
+Czechia,country,2023,530
+Czechia,country,2024,520
+Czechoslovakia (former),country,2015,60
+Czechoslovakia (former),country,2016,60
+Czechoslovakia (former),country,2017,50
+Czechoslovakia (former),country,2018,50
+Czechoslovakia (former),country,2019,0
+Czechoslovakia (former),country,2020,70
+Czechoslovakia (former),country,2021,50
+Czechoslovakia (former),country,2022,60
+Czechoslovakia (former),country,2023,60
+Czechoslovakia (former),country,2024,40
+Denmark,country,2015,610
+Denmark,country,2016,520
+Denmark,country,2017,460
+Denmark,country,2018,350
+Denmark,country,2019,420
+Denmark,country,2020,410
+Denmark,country,2021,320
+Denmark,country,2022,370
+Denmark,country,2023,430
+Denmark,country,2024,300
+Djibouti,country,2015,370
+Djibouti,country,2016,280
+Djibouti,country,2017,220
+Djibouti,country,2018,280
+Djibouti,country,2019,150
+Djibouti,country,2020,80
+Djibouti,country,2021,110
+Djibouti,country,2022,150
+Djibouti,country,2023,160
+Djibouti,country,2024,170
+Dominica,country,2015,230
+Dominica,country,2016,300
+Dominica,country,2017,510
+Dominica,country,2018,490
+Dominica,country,2019,510
+Dominica,country,2020,290
+Dominica,country,2021,280
+Dominica,country,2022,460
+Dominica,country,2023,390
+Dominica,country,2024,400
+Dominican Republic,country,2015,50610
+Dominican Republic,country,2016,61160
+Dominican Republic,country,2017,58520
+Dominican Republic,country,2018,57410
+Dominican Republic,country,2019,49910
+Dominican Republic,country,2020,30010
+Dominican Republic,country,2021,24550
+Dominican Republic,country,2022,40150
+Dominican Republic,country,2023,68870
+Dominican Republic,country,2024,69630
+Ecuador,country,2015,10190
+Ecuador,country,2016,10760
+Ecuador,country,2017,10590
+Ecuador,country,2018,11470
+Ecuador,country,2019,11080
+Ecuador,country,2020,6160
+Ecuador,country,2021,7530
+Ecuador,country,2022,11910
+Ecuador,country,2023,11300
+Ecuador,country,2024,13800
+Egypt,country,2015,12090
+Egypt,country,2016,12050
+Egypt,country,2017,9830
+Egypt,country,2018,9830
+Egypt,country,2019,9480
+Egypt,country,2020,6160
+Egypt,country,2021,4400
+Egypt,country,2022,8350
+Egypt,country,2023,10190
+Egypt,country,2024,9420
+El Salvador,country,2015,19490
+El Salvador,country,2016,23450
+El Salvador,country,2017,25110
+El Salvador,country,2018,28330
+El Salvador,country,2019,27660
+El Salvador,country,2020,17910
+El Salvador,country,2021,18670
+El Salvador,country,2022,30880
+El Salvador,country,2023,26210
+El Salvador,country,2024,31110
+Equatorial Guinea,country,2015,30
+Equatorial Guinea,country,2016,20
+Equatorial Guinea,country,2017,20
+Equatorial Guinea,country,2018,20
+Equatorial Guinea,country,2019,30
+Equatorial Guinea,country,2020,30
+Equatorial Guinea,country,2021,30
+Equatorial Guinea,country,2022,50
+Equatorial Guinea,country,2023,60
+Equatorial Guinea,country,2024,70
+Eritrea,country,2015,2220
+Eritrea,country,2016,2270
+Eritrea,country,2017,2450
+Eritrea,country,2018,2430
+Eritrea,country,2019,2390
+Eritrea,country,2020,1880
+Eritrea,country,2021,1300
+Eritrea,country,2022,1760
+Eritrea,country,2023,1520
+Eritrea,country,2024,1530
+Estonia,country,2015,190
+Estonia,country,2016,210
+Estonia,country,2017,180
+Estonia,country,2018,150
+Estonia,country,2019,190
+Estonia,country,2020,130
+Estonia,country,2021,140
+Estonia,country,2022,120
+Estonia,country,2023,140
+Estonia,country,2024,130
+Eswatini,country,2015,20
+Eswatini,country,2016,20
+Eswatini,country,2017,20
+Eswatini,country,2018,20
+Eswatini,country,2019,30
+Eswatini,country,2020,30
+Eswatini,country,2021,30
+Eswatini,country,2022,20
+Eswatini,country,2023,20
+Eswatini,country,2024,40
+Ethiopia,country,2015,11390
+Ethiopia,country,2016,13230
+Ethiopia,country,2017,14640
+Ethiopia,country,2018,12400
+Ethiopia,country,2019,9060
+Ethiopia,country,2020,6280
+Ethiopia,country,2021,3710
+Ethiopia,country,2022,5720
+Ethiopia,country,2023,6510
+Ethiopia,country,2024,9900
+Fiji,country,2015,880
+Fiji,country,2016,870
+Fiji,country,2017,810
+Fiji,country,2018,730
+Fiji,country,2019,730
+Fiji,country,2020,430
+Fiji,country,2021,420
+Fiji,country,2022,1120
+Fiji,country,2023,960
+Fiji,country,2024,1170
+Finland,country,2015,410
+Finland,country,2016,490
+Finland,country,2017,440
+Finland,country,2018,440
+Finland,country,2019,500
+Finland,country,2020,320
+Finland,country,2021,320
+Finland,country,2022,290
+Finland,country,2023,320
+Finland,country,2024,340
+France,country,2015,4690
+France,country,2016,5160
+France,country,2017,4780
+France,country,2018,4280
+France,country,2019,4790
+France,country,2020,4050
+France,country,2021,4110
+France,country,2022,4350
+France,country,2023,4480
+France,country,2024,3660
+French Polynesia,country,2015,10
+French Polynesia,country,2016,30
+French Polynesia,country,2017,20
+French Polynesia,country,2018,10
+French Polynesia,country,2019,30
+French Polynesia,country,2020,20
+French Polynesia,country,2021,10
+French Polynesia,country,2022,50
+French Polynesia,country,2023,20
+French Polynesia,country,2024,30
+Gabon,country,2015,150
+Gabon,country,2016,170
+Gabon,country,2017,150
+Gabon,country,2018,110
+Gabon,country,2019,150
+Gabon,country,2020,90
+Gabon,country,2021,120
+Gabon,country,2022,130
+Gabon,country,2023,160
+Gabon,country,2024,180
+Gambia,country,2015,1140
+Gambia,country,2016,1250
+Gambia,country,2017,1130
+Gambia,country,2018,1020
+Gambia,country,2019,1380
+Gambia,country,2020,660
+Gambia,country,2021,780
+Gambia,country,2022,1010
+Gambia,country,2023,1080
+Gambia,country,2024,1300
+Georgia,country,2015,1410
+Georgia,country,2016,1640
+Georgia,country,2017,1630
+Georgia,country,2018,1640
+Georgia,country,2019,1690
+Georgia,country,2020,1180
+Georgia,country,2021,1240
+Georgia,country,2022,2300
+Georgia,country,2023,2690
+Georgia,country,2024,2470
+Germany,country,2015,5440
+Germany,country,2016,5310
+Germany,country,2017,4660
+Germany,country,2018,4440
+Germany,country,2019,4850
+Germany,country,2020,3910
+Germany,country,2021,3900
+Germany,country,2022,4090
+Germany,country,2023,4550
+Germany,country,2024,4130
+Ghana,country,2015,6190
+Ghana,country,2016,6950
+Ghana,country,2017,8460
+Ghana,country,2018,8390
+Ghana,country,2019,8530
+Ghana,country,2020,4630
+Ghana,country,2021,3940
+Ghana,country,2022,5450
+Ghana,country,2023,6910
+Ghana,country,2024,10870
+Greece,country,2015,1210
+Greece,country,2016,1450
+Greece,country,2017,1310
+Greece,country,2018,1210
+Greece,country,2019,1350
+Greece,country,2020,950
+Greece,country,2021,840
+Greece,country,2022,920
+Greece,country,2023,1020
+Greece,country,2024,1060
+Grenada,country,2015,530
+Grenada,country,2016,590
+Grenada,country,2017,540
+Grenada,country,2018,500
+Grenada,country,2019,550
+Grenada,country,2020,310
+Grenada,country,2021,370
+Grenada,country,2022,450
+Grenada,country,2023,450
+Grenada,country,2024,430
+Guatemala,country,2015,11770
+Guatemala,country,2016,13000
+Guatemala,country,2017,13200
+Guatemala,country,2018,15640
+Guatemala,country,2019,13450
+Guatemala,country,2020,7820
+Guatemala,country,2021,8900
+Guatemala,country,2022,16990
+Guatemala,country,2023,15690
+Guatemala,country,2024,17300
+Guinea,country,2015,1390
+Guinea,country,2016,1500
+Guinea,country,2017,1350
+Guinea,country,2018,1280
+Guinea,country,2019,1580
+Guinea,country,2020,860
+Guinea,country,2021,750
+Guinea,country,2022,1370
+Guinea,country,2023,1540
+Guinea,country,2024,1360
+Guinea-Bissau,country,2015,40
+Guinea-Bissau,country,2016,40
+Guinea-Bissau,country,2017,50
+Guinea-Bissau,country,2018,30
+Guinea-Bissau,country,2019,50
+Guinea-Bissau,country,2020,30
+Guinea-Bissau,country,2021,20
+Guinea-Bissau,country,2022,40
+Guinea-Bissau,country,2023,50
+Guinea-Bissau,country,2024,50
+Guyana,country,2015,5540
+Guyana,country,2016,5770
+Guyana,country,2017,5470
+Guyana,country,2018,5170
+Guyana,country,2019,5390
+Guyana,country,2020,3030
+Guyana,country,2021,3440
+Guyana,country,2022,3460
+Guyana,country,2023,5860
+Guyana,country,2024,4610
+Haiti,country,2015,16970
+Haiti,country,2016,23580
+Haiti,country,2017,21820
+Haiti,country,2018,21360
+Haiti,country,2019,17250
+Haiti,country,2020,9340
+Haiti,country,2021,11460
+Haiti,country,2022,10430
+Haiti,country,2023,15450
+Haiti,country,2024,10800
+Honduras,country,2015,9270
+Honduras,country,2016,13300
+Honduras,country,2017,11390
+Honduras,country,2018,13790
+Honduras,country,2019,15900
+Honduras,country,2020,8280
+Honduras,country,2021,10120
+Honduras,country,2022,17100
+Honduras,country,2023,14140
+Honduras,country,2024,17250
+Hong Kong,country,2015,2090
+Hong Kong,country,2016,2510
+Hong Kong,country,2017,2420
+Hong Kong,country,2018,2080
+Hong Kong,country,2019,2020
+Hong Kong,country,2020,1780
+Hong Kong,country,2021,1330
+Hong Kong,country,2022,2300
+Hong Kong,country,2023,2290
+Hong Kong,country,2024,1950
+Hungary,country,2015,1100
+Hungary,country,2016,1050
+Hungary,country,2017,970
+Hungary,country,2018,920
+Hungary,country,2019,1070
+Hungary,country,2020,760
+Hungary,country,2021,730
+Hungary,country,2022,840
+Hungary,country,2023,810
+Hungary,country,2024,850
+Iceland,country,2015,100
+Iceland,country,2016,100
+Iceland,country,2017,90
+Iceland,country,2018,90
+Iceland,country,2019,70
+Iceland,country,2020,80
+Iceland,country,2021,80
+Iceland,country,2022,70
+Iceland,country,2023,60
+Iceland,country,2024,70
+India,country,2015,64120
+India,country,2016,64690
+India,country,2017,60390
+India,country,2018,59820
+India,country,2019,54500
+India,country,2020,46360
+India,country,2021,93450
+India,country,2022,127010
+India,country,2023,78070
+India,country,2024,66800
+Indonesia,country,2015,2080
+Indonesia,country,2016,2130
+Indonesia,country,2017,1910
+Indonesia,country,2018,1760
+Indonesia,country,2019,1900
+Indonesia,country,2020,1430
+Indonesia,country,2021,1590
+Indonesia,country,2022,1750
+Indonesia,country,2023,1930
+Indonesia,country,2024,1970
+Iran,country,2015,13110
+Iran,country,2016,13300
+Iran,country,2017,13790
+Iran,country,2018,10120
+Iran,country,2019,6640
+Iran,country,2020,8810
+Iran,country,2021,5730
+Iran,country,2022,9410
+Iran,country,2023,11450
+Iran,country,2024,10050
+Iraq,country,2015,21110
+Iraq,country,2016,18900
+Iraq,country,2017,14200
+Iraq,country,2018,14350
+Iraq,country,2019,6510
+Iraq,country,2020,2270
+Iraq,country,2021,1730
+Iraq,country,2022,2800
+Iraq,country,2023,3960
+Iraq,country,2024,4040
+Ireland,country,2015,1610
+Ireland,country,2016,1760
+Ireland,country,2017,1490
+Ireland,country,2018,1400
+Ireland,country,2019,1760
+Ireland,country,2020,1470
+Ireland,country,2021,1360
+Ireland,country,2022,1370
+Ireland,country,2023,1340
+Ireland,country,2024,1190
+Israel,country,2015,3970
+Israel,country,2016,4140
+Israel,country,2017,3800
+Israel,country,2018,3710
+Israel,country,2019,4300
+Israel,country,2020,3690
+Israel,country,2021,3100
+Israel,country,2022,3440
+Israel,country,2023,3650
+Israel,country,2024,3800
+Italy,country,2015,3540
+Italy,country,2016,4080
+Italy,country,2017,3660
+Italy,country,2018,3330
+Italy,country,2019,3820
+Italy,country,2020,3180
+Italy,country,2021,3070
+Italy,country,2022,3480
+Italy,country,2023,3470
+Italy,country,2024,3170
+Jamaica,country,2015,17640
+Jamaica,country,2016,23350
+Jamaica,country,2017,21910
+Jamaica,country,2018,20350
+Jamaica,country,2019,21690
+Jamaica,country,2020,12830
+Jamaica,country,2021,13360
+Jamaica,country,2022,16480
+Jamaica,country,2023,21460
+Jamaica,country,2024,28670
+Japan,country,2015,5400
+Japan,country,2016,5210
+Japan,country,2017,4640
+Japan,country,2018,4320
+Japan,country,2019,4500
+Japan,country,2020,3910
+Japan,country,2021,3960
+Japan,country,2022,4180
+Japan,country,2023,4060
+Japan,country,2024,3740
+Jordan,country,2015,4660
+Jordan,country,2016,5270
+Jordan,country,2017,5260
+Jordan,country,2018,5320
+Jordan,country,2019,5000
+Jordan,country,2020,3060
+Jordan,country,2021,3420
+Jordan,country,2022,4780
+Jordan,country,2023,7140
+Jordan,country,2024,6420
+Kazakhstan,country,2015,1200
+Kazakhstan,country,2016,1310
+Kazakhstan,country,2017,1380
+Kazakhstan,country,2018,1380
+Kazakhstan,country,2019,1530
+Kazakhstan,country,2020,1310
+Kazakhstan,country,2021,1330
+Kazakhstan,country,2022,1790
+Kazakhstan,country,2023,2900
+Kazakhstan,country,2024,2490
+Kenya,country,2015,5600
+Kenya,country,2016,6270
+Kenya,country,2017,6960
+Kenya,country,2018,7190
+Kenya,country,2019,7050
+Kenya,country,2020,4030
+Kenya,country,2021,3090
+Kenya,country,2022,5010
+Kenya,country,2023,5080
+Kenya,country,2024,8900
+Kiribati,country,2015,0
+Kiribati,country,2016,10
+Kiribati,country,2017,0
+Kiribati,country,2018,0
+Kiribati,country,2019,0
+Kiribati,country,2020,0
+Kiribati,country,2021,10
+Kiribati,country,2022,0
+Kiribati,country,2023,0
+Kiribati,country,2024,20
+"Korea, North",country,2015,60
+"Korea, North",country,2016,50
+"Korea, North",country,2017,30
+"Korea, North",country,2018,40
+"Korea, North",country,2019,30
+"Korea, North",country,2020,30
+"Korea, North",country,2021,20
+"Korea, North",country,2022,20
+"Korea, North",country,2023,20
+"Korea, North",country,2024,40
+"Korea, South",country,2015,17140
+"Korea, South",country,2016,21800
+"Korea, South",country,2017,19190
+"Korea, South",country,2018,17680
+"Korea, South",country,2019,18480
+"Korea, South",country,2020,16240
+"Korea, South",country,2021,12350
+"Korea, South",country,2022,16170
+"Korea, South",country,2023,15770
+"Korea, South",country,2024,15100
+Kosovo,country,2015,810
+Kosovo,country,2016,1020
+Kosovo,country,2017,1010
+Kosovo,country,2018,890
+Kosovo,country,2019,1020
+Kosovo,country,2020,680
+Kosovo,country,2021,560
+Kosovo,country,2022,850
+Kosovo,country,2023,1040
+Kosovo,country,2024,720
+Kuwait,country,2015,1060
+Kuwait,country,2016,1190
+Kuwait,country,2017,1180
+Kuwait,country,2018,1090
+Kuwait,country,2019,1200
+Kuwait,country,2020,770
+Kuwait,country,2021,920
+Kuwait,country,2022,1120
+Kuwait,country,2023,1170
+Kuwait,country,2024,1030
+Kyrgyzstan,country,2015,790
+Kyrgyzstan,country,2016,850
+Kyrgyzstan,country,2017,720
+Kyrgyzstan,country,2018,910
+Kyrgyzstan,country,2019,880
+Kyrgyzstan,country,2020,590
+Kyrgyzstan,country,2021,710
+Kyrgyzstan,country,2022,1640
+Kyrgyzstan,country,2023,2680
+Kyrgyzstan,country,2024,2510
+Laos,country,2015,920
+Laos,country,2016,860
+Laos,country,2017,690
+Laos,country,2018,860
+Laos,country,2019,850
+Laos,country,2020,490
+Laos,country,2021,350
+Laos,country,2022,620
+Laos,country,2023,730
+Laos,country,2024,1000
+Latvia,country,2015,480
+Latvia,country,2016,390
+Latvia,country,2017,360
+Latvia,country,2018,360
+Latvia,country,2019,320
+Latvia,country,2020,220
+Latvia,country,2021,260
+Latvia,country,2022,250
+Latvia,country,2023,240
+Latvia,country,2024,240
+Lebanon,country,2015,2810
+Lebanon,country,2016,2970
+Lebanon,country,2017,2820
+Lebanon,country,2018,2580
+Lebanon,country,2019,2610
+Lebanon,country,2020,2120
+Lebanon,country,2021,2250
+Lebanon,country,2022,3430
+Lebanon,country,2023,3650
+Lebanon,country,2024,4740
+Lesotho,country,2015,20
+Lesotho,country,2016,20
+Lesotho,country,2017,20
+Lesotho,country,2018,10
+Lesotho,country,2019,20
+Lesotho,country,2020,10
+Lesotho,country,2021,10
+Lesotho,country,2022,10
+Lesotho,country,2023,20
+Lesotho,country,2024,10
+Liberia,country,2015,3800
+Liberia,country,2016,3620
+Liberia,country,2017,4160
+Liberia,country,2018,3100
+Liberia,country,2019,3500
+Liberia,country,2020,1670
+Liberia,country,2021,2500
+Liberia,country,2022,2410
+Liberia,country,2023,2590
+Liberia,country,2024,3170
+Libya,country,2015,730
+Libya,country,2016,640
+Libya,country,2017,780
+Libya,country,2018,500
+Libya,country,2019,510
+Libya,country,2020,510
+Libya,country,2021,410
+Libya,country,2022,710
+Libya,country,2023,920
+Libya,country,2024,590
+Lithuania,country,2015,750
+Lithuania,country,2016,740
+Lithuania,country,2017,650
+Lithuania,country,2018,660
+Lithuania,country,2019,750
+Lithuania,country,2020,480
+Lithuania,country,2021,490
+Lithuania,country,2022,510
+Lithuania,country,2023,530
+Lithuania,country,2024,600
+Luxembourg,country,2015,30
+Luxembourg,country,2016,30
+Luxembourg,country,2017,30
+Luxembourg,country,2018,30
+Luxembourg,country,2019,40
+Luxembourg,country,2020,20
+Luxembourg,country,2021,30
+Luxembourg,country,2022,30
+Luxembourg,country,2023,60
+Luxembourg,country,2024,40
+Macau,country,2015,100
+Macau,country,2016,110
+Macau,country,2017,110
+Macau,country,2018,90
+Macau,country,2019,100
+Macau,country,2020,60
+Macau,country,2021,50
+Macau,country,2022,60
+Macau,country,2023,90
+Macau,country,2024,80
+Madagascar,country,2015,70
+Madagascar,country,2016,90
+Madagascar,country,2017,60
+Madagascar,country,2018,80
+Madagascar,country,2019,80
+Madagascar,country,2020,80
+Madagascar,country,2021,80
+Madagascar,country,2022,100
+Madagascar,country,2023,80
+Madagascar,country,2024,80
+Malawi,country,2015,160
+Malawi,country,2016,210
+Malawi,country,2017,230
+Malawi,country,2018,260
+Malawi,country,2019,210
+Malawi,country,2020,200
+Malawi,country,2021,170
+Malawi,country,2022,180
+Malawi,country,2023,200
+Malawi,country,2024,300
+Malaysia,country,2015,2750
+Malaysia,country,2016,3380
+Malaysia,country,2017,4110
+Malaysia,country,2018,3050
+Malaysia,country,2019,2300
+Malaysia,country,2020,1900
+Malaysia,country,2021,1610
+Malaysia,country,2022,1570
+Malaysia,country,2023,1700
+Malaysia,country,2024,1640
+Maldives,country,2015,10
+Maldives,country,2016,10
+Maldives,country,2017,10
+Maldives,country,2018,0
+Maldives,country,2019,10
+Maldives,country,2020,0
+Maldives,country,2021,0
+Maldives,country,2022,10
+Maldives,country,2023,40
+Maldives,country,2024,20
+Mali,country,2015,590
+Mali,country,2016,600
+Mali,country,2017,540
+Mali,country,2018,490
+Mali,country,2019,590
+Mali,country,2020,390
+Mali,country,2021,380
+Mali,country,2022,480
+Mali,country,2023,540
+Mali,country,2024,520
+Malta,country,2015,60
+Malta,country,2016,70
+Malta,country,2017,80
+Malta,country,2018,60
+Malta,country,2019,50
+Malta,country,2020,40
+Malta,country,2021,20
+Malta,country,2022,30
+Malta,country,2023,40
+Malta,country,2024,40
+Marshall Islands,country,2015,30
+Marshall Islands,country,2016,30
+Marshall Islands,country,2017,20
+Marshall Islands,country,2018,20
+Marshall Islands,country,2019,20
+Marshall Islands,country,2020,10
+Marshall Islands,country,2021,10
+Marshall Islands,country,2022,20
+Marshall Islands,country,2023,10
+Marshall Islands,country,2024,10
+Mauritania,country,2015,300
+Mauritania,country,2016,320
+Mauritania,country,2017,290
+Mauritania,country,2018,210
+Mauritania,country,2019,230
+Mauritania,country,2020,130
+Mauritania,country,2021,140
+Mauritania,country,2022,330
+Mauritania,country,2023,390
+Mauritania,country,2024,250
+Mauritius,country,2015,100
+Mauritius,country,2016,110
+Mauritius,country,2017,100
+Mauritius,country,2018,70
+Mauritius,country,2019,100
+Mauritius,country,2020,70
+Mauritius,country,2021,70
+Mauritius,country,2022,90
+Mauritius,country,2023,60
+Mauritius,country,2024,80
+Mexico,country,2015,158620
+Mexico,country,2016,174530
+Mexico,country,2017,170580
+Mexico,country,2018,161860
+Mexico,country,2019,156050
+Mexico,country,2020,100330
+Mexico,country,2021,107230
+Mexico,country,2022,138770
+Mexico,country,2023,180530
+Mexico,country,2024,202600
+"Micronesia, Federated States",country,2015,10
+"Micronesia, Federated States",country,2016,10
+"Micronesia, Federated States",country,2017,10
+"Micronesia, Federated States",country,2018,20
+"Micronesia, Federated States",country,2019,20
+"Micronesia, Federated States",country,2020,20
+"Micronesia, Federated States",country,2021,10
+"Micronesia, Federated States",country,2022,20
+"Micronesia, Federated States",country,2023,20
+"Micronesia, Federated States",country,2024,10
+Moldova,country,2015,2500
+Moldova,country,2016,2930
+Moldova,country,2017,2480
+Moldova,country,2018,2210
+Moldova,country,2019,1940
+Moldova,country,2020,1370
+Moldova,country,2021,1050
+Moldova,country,2022,1500
+Moldova,country,2023,1540
+Moldova,country,2024,1610
+Monaco,country,2015,10
+Monaco,country,2016,10
+Monaco,country,2017,10
+Monaco,country,2018,10
+Monaco,country,2019,10
+Monaco,country,2020,10
+Monaco,country,2021,10
+Monaco,country,2022,10
+Monaco,country,2023,10
+Monaco,country,2024,0
+Mongolia,country,2015,640
+Mongolia,country,2016,750
+Mongolia,country,2017,660
+Mongolia,country,2018,640
+Mongolia,country,2019,770
+Mongolia,country,2020,540
+Mongolia,country,2021,760
+Mongolia,country,2022,1010
+Mongolia,country,2023,810
+Mongolia,country,2024,1030
+Montenegro,country,2015,250
+Montenegro,country,2016,390
+Montenegro,country,2017,320
+Montenegro,country,2018,300
+Montenegro,country,2019,380
+Montenegro,country,2020,300
+Montenegro,country,2021,270
+Montenegro,country,2022,320
+Montenegro,country,2023,340
+Montenegro,country,2024,440
+Montserrat,country,2015,10
+Montserrat,country,2016,10
+Montserrat,country,2017,10
+Montserrat,country,2018,20
+Montserrat,country,2019,20
+Montserrat,country,2020,10
+Montserrat,country,2021,10
+Montserrat,country,2022,10
+Montserrat,country,2023,10
+Montserrat,country,2024,10
+Morocco,country,2015,3710
+Morocco,country,2016,4590
+Morocco,country,2017,4230
+Morocco,country,2018,3080
+Morocco,country,2019,3720
+Morocco,country,2020,2870
+Morocco,country,2021,3820
+Morocco,country,2022,4760
+Morocco,country,2023,6170
+Morocco,country,2024,5630
+Mozambique,country,2015,110
+Mozambique,country,2016,100
+Mozambique,country,2017,100
+Mozambique,country,2018,100
+Mozambique,country,2019,80
+Mozambique,country,2020,60
+Mozambique,country,2021,50
+Mozambique,country,2022,70
+Mozambique,country,2023,70
+Mozambique,country,2024,70
+Namibia,country,2015,90
+Namibia,country,2016,90
+Namibia,country,2017,130
+Namibia,country,2018,80
+Namibia,country,2019,100
+Namibia,country,2020,90
+Namibia,country,2021,80
+Namibia,country,2022,50
+Namibia,country,2023,100
+Namibia,country,2024,100
+Nauru,country,2015,0
+Nauru,country,2016,0
+Nauru,country,2017,0
+Nauru,country,2018,0
+Nauru,country,2019,0
+Nauru,country,2020,10
+Nauru,country,2021,0
+Nauru,country,2022,0
+Nauru,country,2023,10
+Nauru,country,2024,0
+Nepal,country,2015,12930
+Nepal,country,2016,12850
+Nepal,country,2017,11610
+Nepal,country,2018,11950
+Nepal,country,2019,10200
+Nepal,country,2020,7850
+Nepal,country,2021,7310
+Nepal,country,2022,12010
+Nepal,country,2023,11930
+Nepal,country,2024,12850
+Netherlands,country,2015,1310
+Netherlands,country,2016,1320
+Netherlands,country,2017,1060
+Netherlands,country,2018,1000
+Netherlands,country,2019,1270
+Netherlands,country,2020,960
+Netherlands,country,2021,1010
+Netherlands,country,2022,970
+Netherlands,country,2023,1210
+Netherlands,country,2024,1000
+Netherlands Antilles (former),country,2015,20
+Netherlands Antilles (former),country,2016,20
+Netherlands Antilles (former),country,2017,10
+Netherlands Antilles (former),country,2018,10
+Netherlands Antilles (former),country,2019,20
+Netherlands Antilles (former),country,2020,10
+Netherlands Antilles (former),country,2021,10
+Netherlands Antilles (former),country,2022,10
+Netherlands Antilles (former),country,2023,10
+Netherlands Antilles (former),country,2024,10
+New Zealand,country,2015,860
+New Zealand,country,2016,850
+New Zealand,country,2017,800
+New Zealand,country,2018,720
+New Zealand,country,2019,840
+New Zealand,country,2020,610
+New Zealand,country,2021,670
+New Zealand,country,2022,650
+New Zealand,country,2023,720
+New Zealand,country,2024,670
+Nicaragua,country,2015,3320
+Nicaragua,country,2016,3490
+Nicaragua,country,2017,3070
+Nicaragua,country,2018,3060
+Nicaragua,country,2019,3820
+Nicaragua,country,2020,2570
+Nicaragua,country,2021,4220
+Nicaragua,country,2022,3750
+Nicaragua,country,2023,3870
+Nicaragua,country,2024,4180
+Niger,country,2015,60
+Niger,country,2016,120
+Niger,country,2017,120
+Niger,country,2018,90
+Niger,country,2019,200
+Niger,country,2020,140
+Niger,country,2021,180
+Niger,country,2022,200
+Niger,country,2023,200
+Niger,country,2024,250
+Nigeria,country,2015,11540
+Nigeria,country,2016,14380
+Nigeria,country,2017,13540
+Nigeria,country,2018,13950
+Nigeria,country,2019,15890
+Nigeria,country,2020,12400
+Nigeria,country,2021,13100
+Nigeria,country,2022,12390
+Nigeria,country,2023,15790
+Nigeria,country,2024,19610
+North Macedonia,country,2015,1060
+North Macedonia,country,2016,1260
+North Macedonia,country,2017,1030
+North Macedonia,country,2018,1080
+North Macedonia,country,2019,1080
+North Macedonia,country,2020,590
+North Macedonia,country,2021,750
+North Macedonia,country,2022,980
+North Macedonia,country,2023,920
+North Macedonia,country,2024,880
+Norway,country,2015,310
+Norway,country,2016,360
+Norway,country,2017,290
+Norway,country,2018,280
+Norway,country,2019,330
+Norway,country,2020,250
+Norway,country,2021,230
+Norway,country,2022,280
+Norway,country,2023,310
+Norway,country,2024,340
+Oman,country,2015,90
+Oman,country,2016,120
+Oman,country,2017,100
+Oman,country,2018,110
+Oman,country,2019,150
+Oman,country,2020,120
+Oman,country,2021,150
+Oman,country,2022,210
+Oman,country,2023,210
+Oman,country,2024,170
+Pakistan,country,2015,18060
+Pakistan,country,2016,19310
+Pakistan,country,2017,17410
+Pakistan,country,2018,15800
+Pakistan,country,2019,13920
+Pakistan,country,2020,10470
+Pakistan,country,2021,9690
+Pakistan,country,2022,11780
+Pakistan,country,2023,11110
+Pakistan,country,2024,23310
+Palau,country,2015,20
+Palau,country,2016,10
+Palau,country,2017,10
+Palau,country,2018,10
+Palau,country,2019,10
+Palau,country,2020,10
+Palau,country,2021,10
+Palau,country,2022,10
+Palau,country,2023,10
+Palau,country,2024,10
+Panama,country,2015,1050
+Panama,country,2016,1030
+Panama,country,2017,890
+Panama,country,2018,900
+Panama,country,2019,1060
+Panama,country,2020,600
+Panama,country,2021,840
+Panama,country,2022,950
+Panama,country,2023,1010
+Panama,country,2024,1130
+Papua New Guinea,country,2015,10
+Papua New Guinea,country,2016,20
+Papua New Guinea,country,2017,20
+Papua New Guinea,country,2018,30
+Papua New Guinea,country,2019,20
+Papua New Guinea,country,2020,20
+Papua New Guinea,country,2021,20
+Papua New Guinea,country,2022,30
+Papua New Guinea,country,2023,40
+Papua New Guinea,country,2024,40
+Paraguay,country,2015,380
+Paraguay,country,2016,430
+Paraguay,country,2017,390
+Paraguay,country,2018,390
+Paraguay,country,2019,450
+Paraguay,country,2020,260
+Paraguay,country,2021,360
+Paraguay,country,2022,380
+Paraguay,country,2023,450
+Paraguay,country,2024,660
+Peru,country,2015,10150
+Peru,country,2016,10940
+Peru,country,2017,10120
+Peru,country,2018,9880
+Peru,country,2019,10050
+Peru,country,2020,5630
+Peru,country,2021,5040
+Peru,country,2022,8040
+Peru,country,2023,12580
+Peru,country,2024,12960
+Philippines,country,2015,56480
+Philippines,country,2016,53290
+Philippines,country,2017,49150
+Philippines,country,2018,47260
+Philippines,country,2019,45920
+Philippines,country,2020,25490
+Philippines,country,2021,27510
+Philippines,country,2022,36000
+Philippines,country,2023,49200
+Philippines,country,2024,48820
+Poland,country,2015,5280
+Poland,country,2016,5600
+Poland,country,2017,4850
+Poland,country,2018,4360
+Poland,country,2019,4700
+Poland,country,2020,3340
+Poland,country,2021,2970
+Poland,country,2022,3190
+Poland,country,2023,3170
+Poland,country,2024,3610
+Portugal,country,2015,860
+Portugal,country,2016,1010
+Portugal,country,2017,940
+Portugal,country,2018,890
+Portugal,country,2019,940
+Portugal,country,2020,680
+Portugal,country,2021,750
+Portugal,country,2022,750
+Portugal,country,2023,890
+Portugal,country,2024,780
+Qatar,country,2015,230
+Qatar,country,2016,270
+Qatar,country,2017,220
+Qatar,country,2018,240
+Qatar,country,2019,290
+Qatar,country,2020,220
+Qatar,country,2021,320
+Qatar,country,2022,430
+Qatar,country,2023,660
+Qatar,country,2024,570
+Romania,country,2015,3380
+Romania,country,2016,3550
+Romania,country,2017,2950
+Romania,country,2018,2450
+Romania,country,2019,2620
+Romania,country,2020,1990
+Romania,country,2021,1850
+Romania,country,2022,1830
+Romania,country,2023,1860
+Romania,country,2024,1890
+Russia,country,2015,8800
+Russia,country,2016,9300
+Russia,country,2017,8920
+Russia,country,2018,8620
+Russia,country,2019,9820
+Russia,country,2020,7970
+Russia,country,2021,5530
+Russia,country,2022,8910
+Russia,country,2023,11570
+Russia,country,2024,10720
+Rwanda,country,2015,730
+Rwanda,country,2016,1360
+Rwanda,country,2017,1390
+Rwanda,country,2018,1620
+Rwanda,country,2019,1510
+Rwanda,country,2020,1080
+Rwanda,country,2021,780
+Rwanda,country,2022,1540
+Rwanda,country,2023,1850
+Rwanda,country,2024,1500
+Saint Kitts and Nevis,country,2015,220
+Saint Kitts and Nevis,country,2016,250
+Saint Kitts and Nevis,country,2017,240
+Saint Kitts and Nevis,country,2018,250
+Saint Kitts and Nevis,country,2019,240
+Saint Kitts and Nevis,country,2020,110
+Saint Kitts and Nevis,country,2021,110
+Saint Kitts and Nevis,country,2022,140
+Saint Kitts and Nevis,country,2023,150
+Saint Kitts and Nevis,country,2024,190
+Saint Lucia,country,2015,740
+Saint Lucia,country,2016,780
+Saint Lucia,country,2017,780
+Saint Lucia,country,2018,700
+Saint Lucia,country,2019,730
+Saint Lucia,country,2020,460
+Saint Lucia,country,2021,460
+Saint Lucia,country,2022,630
+Saint Lucia,country,2023,560
+Saint Lucia,country,2024,610
+Saint Martin (French),country,2015,0
+Saint Martin (French),country,2016,0
+Saint Martin (French),country,2017,0
+Saint Martin (French),country,2018,0
+Saint Martin (French),country,2019,0
+Saint Martin (French),country,2020,0
+Saint Martin (French),country,2021,10
+Saint Martin (French),country,2022,20
+Saint Martin (French),country,2023,10
+Saint Martin (French),country,2024,10
+Saint Vincent and the Grenadines,country,2015,420
+Saint Vincent and the Grenadines,country,2016,420
+Saint Vincent and the Grenadines,country,2017,360
+Saint Vincent and the Grenadines,country,2018,330
+Saint Vincent and the Grenadines,country,2019,400
+Saint Vincent and the Grenadines,country,2020,200
+Saint Vincent and the Grenadines,country,2021,230
+Saint Vincent and the Grenadines,country,2022,320
+Saint Vincent and the Grenadines,country,2023,260
+Saint Vincent and the Grenadines,country,2024,260
+Samoa,country,2015,210
+Samoa,country,2016,220
+Samoa,country,2017,190
+Samoa,country,2018,180
+Samoa,country,2019,200
+Samoa,country,2020,150
+Samoa,country,2021,130
+Samoa,country,2022,140
+Samoa,country,2023,170
+Samoa,country,2024,230
+Sao Tome and Principe,country,2015,10
+Sao Tome and Principe,country,2016,10
+Sao Tome and Principe,country,2017,10
+Sao Tome and Principe,country,2018,10
+Sao Tome and Principe,country,2019,10
+Sao Tome and Principe,country,2020,0
+Sao Tome and Principe,country,2021,0
+Sao Tome and Principe,country,2022,20
+Sao Tome and Principe,country,2023,10
+Sao Tome and Principe,country,2024,10
+Saudi Arabia,country,2015,1740
+Saudi Arabia,country,2016,2120
+Saudi Arabia,country,2017,2140
+Saudi Arabia,country,2018,2100
+Saudi Arabia,country,2019,2510
+Saudi Arabia,country,2020,1850
+Saudi Arabia,country,2021,1780
+Saudi Arabia,country,2022,2760
+Saudi Arabia,country,2023,3040
+Saudi Arabia,country,2024,2700
+Senegal,country,2015,1240
+Senegal,country,2016,1530
+Senegal,country,2017,1470
+Senegal,country,2018,1420
+Senegal,country,2019,1670
+Senegal,country,2020,1000
+Senegal,country,2021,960
+Senegal,country,2022,1250
+Senegal,country,2023,1400
+Senegal,country,2024,1700
+Serbia,country,2015,1280
+Serbia,country,2016,1350
+Serbia,country,2017,1410
+Serbia,country,2018,1220
+Serbia,country,2019,1530
+Serbia,country,2020,1080
+Serbia,country,2021,810
+Serbia,country,2022,640
+Serbia,country,2023,690
+Serbia,country,2024,830
+Serbia and Montenegro (former),country,2015,230
+Serbia and Montenegro (former),country,2016,200
+Serbia and Montenegro (former),country,2017,140
+Serbia and Montenegro (former),country,2018,130
+Serbia and Montenegro (former),country,2019,140
+Serbia and Montenegro (former),country,2020,150
+Serbia and Montenegro (former),country,2021,400
+Serbia and Montenegro (former),country,2022,540
+Serbia and Montenegro (former),country,2023,540
+Serbia and Montenegro (former),country,2024,460
+Seychelles,country,2015,10
+Seychelles,country,2016,20
+Seychelles,country,2017,10
+Seychelles,country,2018,10
+Seychelles,country,2019,10
+Seychelles,country,2020,0
+Seychelles,country,2021,0
+Seychelles,country,2022,10
+Seychelles,country,2023,10
+Seychelles,country,2024,10
+Sierra Leone,country,2015,1600
+Sierra Leone,country,2016,1540
+Sierra Leone,country,2017,2060
+Sierra Leone,country,2018,1530
+Sierra Leone,country,2019,1440
+Sierra Leone,country,2020,710
+Sierra Leone,country,2021,1230
+Sierra Leone,country,2022,2320
+Sierra Leone,country,2023,1870
+Sierra Leone,country,2024,1680
+Singapore,country,2015,780
+Singapore,country,2016,810
+Singapore,country,2017,820
+Singapore,country,2018,800
+Singapore,country,2019,820
+Singapore,country,2020,810
+Singapore,country,2021,800
+Singapore,country,2022,970
+Singapore,country,2023,880
+Singapore,country,2024,770
+Sint Maarten,country,2015,50
+Sint Maarten,country,2016,40
+Sint Maarten,country,2017,40
+Sint Maarten,country,2018,30
+Sint Maarten,country,2019,40
+Sint Maarten,country,2020,20
+Sint Maarten,country,2021,20
+Sint Maarten,country,2022,40
+Sint Maarten,country,2023,50
+Sint Maarten,country,2024,40
+Slovakia,country,2015,420
+Slovakia,country,2016,480
+Slovakia,country,2017,390
+Slovakia,country,2018,370
+Slovakia,country,2019,420
+Slovakia,country,2020,340
+Slovakia,country,2021,310
+Slovakia,country,2022,320
+Slovakia,country,2023,330
+Slovakia,country,2024,350
+Slovenia,country,2015,110
+Slovenia,country,2016,120
+Slovenia,country,2017,110
+Slovenia,country,2018,100
+Slovenia,country,2019,120
+Slovenia,country,2020,80
+Slovenia,country,2021,90
+Slovenia,country,2022,90
+Slovenia,country,2023,100
+Slovenia,country,2024,70
+Somalia,country,2015,6800
+Somalia,country,2016,6960
+Somalia,country,2017,7400
+Somalia,country,2018,7560
+Somalia,country,2019,3750
+Somalia,country,2020,2020
+Somalia,country,2021,960
+Somalia,country,2022,1040
+Somalia,country,2023,1230
+Somalia,country,2024,2030
+South Africa,country,2015,2910
+South Africa,country,2016,3020
+South Africa,country,2017,2910
+South Africa,country,2018,3010
+South Africa,country,2019,3170
+South Africa,country,2020,2730
+South Africa,country,2021,2720
+South Africa,country,2022,3540
+South Africa,country,2023,3850
+South Africa,country,2024,3880
+South Sudan,country,2015,130
+South Sudan,country,2016,120
+South Sudan,country,2017,160
+South Sudan,country,2018,190
+South Sudan,country,2019,190
+South Sudan,country,2020,120
+South Sudan,country,2021,70
+South Sudan,country,2022,100
+South Sudan,country,2023,100
+South Sudan,country,2024,170
+Soviet Union (former),country,2015,1020
+Soviet Union (former),country,2016,1040
+Soviet Union (former),country,2017,940
+Soviet Union (former),country,2018,1020
+Soviet Union (former),country,2019,1230
+Soviet Union (former),country,2020,1070
+Soviet Union (former),country,2021,1080
+Soviet Union (former),country,2022,1240
+Soviet Union (former),country,2023,1440
+Soviet Union (former),country,2024,1320
+Spain,country,2015,3300
+Spain,country,2016,3520
+Spain,country,2017,3050
+Spain,country,2018,2840
+Spain,country,2019,3120
+Spain,country,2020,2620
+Spain,country,2021,2640
+Spain,country,2022,2870
+Spain,country,2023,3350
+Spain,country,2024,2820
+Sri Lanka,country,2015,1760
+Sri Lanka,country,2016,1910
+Sri Lanka,country,2017,1630
+Sri Lanka,country,2018,1590
+Sri Lanka,country,2019,1690
+Sri Lanka,country,2020,1460
+Sri Lanka,country,2021,1230
+Sri Lanka,country,2022,2570
+Sri Lanka,country,2023,2270
+Sri Lanka,country,2024,2290
+Sudan,country,2015,3580
+Sudan,country,2016,3160
+Sudan,country,2017,3520
+Sudan,country,2018,3660
+Sudan,country,2019,2950
+Sudan,country,2020,1870
+Sudan,country,2021,870
+Sudan,country,2022,1370
+Sudan,country,2023,3340
+Sudan,country,2024,3880
+Suriname,country,2015,130
+Suriname,country,2016,160
+Suriname,country,2017,140
+Suriname,country,2018,180
+Suriname,country,2019,170
+Suriname,country,2020,120
+Suriname,country,2021,120
+Suriname,country,2022,110
+Suriname,country,2023,140
+Suriname,country,2024,160
+Sweden,country,2015,1070
+Sweden,country,2016,1140
+Sweden,country,2017,950
+Sweden,country,2018,890
+Sweden,country,2019,1020
+Sweden,country,2020,840
+Sweden,country,2021,790
+Sweden,country,2022,750
+Sweden,country,2023,820
+Sweden,country,2024,770
+Switzerland,country,2015,640
+Switzerland,country,2016,740
+Switzerland,country,2017,570
+Switzerland,country,2018,570
+Switzerland,country,2019,600
+Switzerland,country,2020,590
+Switzerland,country,2021,610
+Switzerland,country,2022,610
+Switzerland,country,2023,620
+Switzerland,country,2024,500
+Syria,country,2015,3840
+Syria,country,2016,4800
+Syria,country,2017,5880
+Syria,country,2018,14690
+Syria,country,2019,5970
+Syria,country,2020,3180
+Syria,country,2021,1750
+Syria,country,2022,3250
+Syria,country,2023,3680
+Syria,country,2024,5590
+Taiwan,country,2015,4890
+Taiwan,country,2016,5120
+Taiwan,country,2017,4860
+Taiwan,country,2018,5080
+Taiwan,country,2019,5800
+Taiwan,country,2020,4760
+Taiwan,country,2021,4250
+Taiwan,country,2022,5090
+Taiwan,country,2023,5300
+Taiwan,country,2024,5020
+Tajikistan,country,2015,600
+Tajikistan,country,2016,590
+Tajikistan,country,2017,650
+Tajikistan,country,2018,890
+Tajikistan,country,2019,1160
+Tajikistan,country,2020,520
+Tajikistan,country,2021,540
+Tajikistan,country,2022,950
+Tajikistan,country,2023,2090
+Tajikistan,country,2024,2140
+Tanzania,country,2015,800
+Tanzania,country,2016,790
+Tanzania,country,2017,1420
+Tanzania,country,2018,3190
+Tanzania,country,2019,3140
+Tanzania,country,2020,2310
+Tanzania,country,2021,1440
+Tanzania,country,2022,1640
+Tanzania,country,2023,1820
+Tanzania,country,2024,1850
+Thailand,country,2015,7500
+Thailand,country,2016,7040
+Thailand,country,2017,6310
+Thailand,country,2018,5560
+Thailand,country,2019,5550
+Thailand,country,2020,4180
+Thailand,country,2021,4040
+Thailand,country,2022,4630
+Thailand,country,2023,5230
+Thailand,country,2024,5390
+Togo,country,2015,1550
+Togo,country,2016,1940
+Togo,country,2017,1570
+Togo,country,2018,1530
+Togo,country,2019,1550
+Togo,country,2020,1280
+Togo,country,2021,1140
+Togo,country,2022,1890
+Togo,country,2023,2100
+Togo,country,2024,2330
+Tonga,country,2015,330
+Tonga,country,2016,280
+Tonga,country,2017,260
+Tonga,country,2018,230
+Tonga,country,2019,260
+Tonga,country,2020,200
+Tonga,country,2021,170
+Tonga,country,2022,210
+Tonga,country,2023,250
+Tonga,country,2024,310
+Trinidad and Tobago,country,2015,3210
+Trinidad and Tobago,country,2016,3470
+Trinidad and Tobago,country,2017,3100
+Trinidad and Tobago,country,2018,2760
+Trinidad and Tobago,country,2019,3150
+Trinidad and Tobago,country,2020,1720
+Trinidad and Tobago,country,2021,1850
+Trinidad and Tobago,country,2022,2440
+Trinidad and Tobago,country,2023,2590
+Trinidad and Tobago,country,2024,2830
+Tunisia,country,2015,520
+Tunisia,country,2016,520
+Tunisia,country,2017,540
+Tunisia,country,2018,520
+Tunisia,country,2019,510
+Tunisia,country,2020,460
+Tunisia,country,2021,510
+Tunisia,country,2022,570
+Tunisia,country,2023,660
+Tunisia,country,2024,710
+Turkey,country,2015,4200
+Turkey,country,2016,4470
+Turkey,country,2017,4840
+Turkey,country,2018,5590
+Turkey,country,2019,5710
+Turkey,country,2020,4360
+Turkey,country,2021,4470
+Turkey,country,2022,7000
+Turkey,country,2023,7330
+Turkey,country,2024,8030
+Turkmenistan,country,2015,230
+Turkmenistan,country,2016,240
+Turkmenistan,country,2017,250
+Turkmenistan,country,2018,290
+Turkmenistan,country,2019,330
+Turkmenistan,country,2020,250
+Turkmenistan,country,2021,160
+Turkmenistan,country,2022,940
+Turkmenistan,country,2023,720
+Turkmenistan,country,2024,670
+Turks and Caicos Islands,country,2015,40
+Turks and Caicos Islands,country,2016,40
+Turks and Caicos Islands,country,2017,40
+Turks and Caicos Islands,country,2018,40
+Turks and Caicos Islands,country,2019,60
+Turks and Caicos Islands,country,2020,30
+Turks and Caicos Islands,country,2021,50
+Turks and Caicos Islands,country,2022,50
+Turks and Caicos Islands,country,2023,50
+Turks and Caicos Islands,country,2024,50
+Uganda,country,2015,1660
+Uganda,country,2016,1650
+Uganda,country,2017,1900
+Uganda,country,2018,2410
+Uganda,country,2019,2560
+Uganda,country,2020,1800
+Uganda,country,2021,1150
+Uganda,country,2022,1620
+Uganda,country,2023,1660
+Uganda,country,2024,2090
+Ukraine,country,2015,7990
+Ukraine,country,2016,10420
+Ukraine,country,2017,10140
+Ukraine,country,2018,11880
+Ukraine,country,2019,11760
+Ukraine,country,2020,9890
+Ukraine,country,2021,7580
+Ukraine,country,2022,11620
+Ukraine,country,2023,11250
+Ukraine,country,2024,9030
+United Arab Emirates,country,2015,1190
+United Arab Emirates,country,2016,1370
+United Arab Emirates,country,2017,1310
+United Arab Emirates,country,2018,1380
+United Arab Emirates,country,2019,1590
+United Arab Emirates,country,2020,1250
+United Arab Emirates,country,2021,1330
+United Arab Emirates,country,2022,1960
+United Arab Emirates,country,2023,1840
+United Arab Emirates,country,2024,1590
+United Kingdom,country,2015,12590
+United Kingdom,country,2016,12670
+United Kingdom,country,2017,10950
+United Kingdom,country,2018,9910
+United Kingdom,country,2019,11340
+United Kingdom,country,2020,9660
+United Kingdom,country,2021,9230
+United Kingdom,country,2022,9140
+United Kingdom,country,2023,9720
+United Kingdom,country,2024,9020
+United States,country,2015,370
+United States,country,2016,470
+United States,country,2017,410
+United States,country,2018,310
+United States,country,2019,260
+United States,country,2020,190
+United States,country,2021,260
+United States,country,2022,290
+United States,country,2023,220
+United States,country,2024,220
+Uruguay,country,2015,1080
+Uruguay,country,2016,970
+Uruguay,country,2017,1000
+Uruguay,country,2018,960
+Uruguay,country,2019,1110
+Uruguay,country,2020,700
+Uruguay,country,2021,830
+Uruguay,country,2022,730
+Uruguay,country,2023,870
+Uruguay,country,2024,1090
+Uzbekistan,country,2015,3980
+Uzbekistan,country,2016,4360
+Uzbekistan,country,2017,4100
+Uzbekistan,country,2018,4610
+Uzbekistan,country,2019,2550
+Uzbekistan,country,2020,1350
+Uzbekistan,country,2021,990
+Uzbekistan,country,2022,4980
+Uzbekistan,country,2023,5550
+Uzbekistan,country,2024,5070
+Venezuela,country,2015,9140
+Venezuela,country,2016,10770
+Venezuela,country,2017,11810
+Venezuela,country,2018,11760
+Venezuela,country,2019,15720
+Venezuela,country,2020,12140
+Venezuela,country,2021,14410
+Venezuela,country,2022,21030
+Venezuela,country,2023,18440
+Venezuela,country,2024,18490
+Vietnam,country,2015,30830
+Vietnam,country,2016,41450
+Vietnam,country,2017,38230
+Vietnam,country,2018,33830
+Vietnam,country,2019,39710
+Vietnam,country,2020,30000
+Vietnam,country,2021,16310
+Vietnam,country,2022,24430
+Vietnam,country,2023,36000
+Vietnam,country,2024,39080
+"Virgin Islands, British",country,2015,40
+"Virgin Islands, British",country,2016,40
+"Virgin Islands, British",country,2017,30
+"Virgin Islands, British",country,2018,40
+"Virgin Islands, British",country,2019,60
+"Virgin Islands, British",country,2020,30
+"Virgin Islands, British",country,2021,40
+"Virgin Islands, British",country,2022,50
+"Virgin Islands, British",country,2023,40
+"Virgin Islands, British",country,2024,50
+Yemen,country,2015,3190
+Yemen,country,2016,13040
+Yemen,country,2017,6030
+Yemen,country,2018,1890
+Yemen,country,2019,3720
+Yemen,country,2020,5910
+Yemen,country,2021,4350
+Yemen,country,2022,5650
+Yemen,country,2023,5580
+Yemen,country,2024,6050
+Zambia,country,2015,460
+Zambia,country,2016,490
+Zambia,country,2017,540
+Zambia,country,2018,480
+Zambia,country,2019,510
+Zambia,country,2020,400
+Zambia,country,2021,360
+Zambia,country,2022,370
+Zambia,country,2023,480
+Zambia,country,2024,610
+Zimbabwe,country,2015,780
+Zimbabwe,country,2016,820
+Zimbabwe,country,2017,810
+Zimbabwe,country,2018,750
+Zimbabwe,country,2019,760
+Zimbabwe,country,2020,670
+Zimbabwe,country,2021,740
+Zimbabwe,country,2022,1430
+Zimbabwe,country,2023,1310
+Zimbabwe,country,2024,1810
+All other countries,other,2015,40
+All other countries,other,2016,40
+All other countries,other,2017,40
+All other countries,other,2018,40
+All other countries,other,2019,40
+All other countries,other,2020,30
+All other countries,other,2021,20
+All other countries,other,2022,50
+All other countries,other,2023,40
+All other countries,other,2024,50
